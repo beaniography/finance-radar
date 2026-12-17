@@ -1,0 +1,66 @@
+name: Daily Finance Radar (09:00 Beijing Time)
+
+on:
+  schedule:
+    # UTC 00:45 = 北京时间 08:45，对冲 GitHub Actions 免费队列 5~15 分钟抖动，确保 08:50~09:00 稳稳送达手机
+    - cron: '45 0 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: '仅试运行不推送手机（true/false）'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+      include_ai_builders:
+        description: '是否同时并入 follow-builders AI Builders 前沿精选'
+        required: false
+        default: 'true'
+        type: choice
+        options:
+          - 'true'
+          - 'false'
+
+permissions:
+  contents: write
+
+jobs:
+  daily-digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run Finance Radar pipeline (Fetch -> L2 Gate -> Reading Bridge -> Summarize -> Mobile Push)
+        env:
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          FEISHU_WEBHOOK_SECRET: ${{ secrets.FEISHU_WEBHOOK_SECRET }}
+          FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
+          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+          FEISHU_RECEIVE_ID: ${{ secrets.FEISHU_RECEIVE_ID }}
+          FEISHU_RECEIVE_ID_TYPE: ${{ secrets.FEISHU_RECEIVE_ID_TYPE }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          INCLUDE_AI_BUILDERS: ${{ inputs.include_ai_builders || vars.INCLUDE_AI_BUILDERS || 'true' }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: node scripts/run-daily.mjs
+
+      - name: Commit updated dedup state and latest digest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add state/seen-items.json output/latest-digest.json output/latest-digest.md
+          git diff --cached --quiet || git commit -m "chore: daily finance radar update [skip ci]"
+          git push

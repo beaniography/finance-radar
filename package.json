@@ -1,0 +1,17 @@
+{
+  "name": "finance-radar",
+  "version": "2.0.0",
+  "description": "权威金融与科技投研早报龙虾 — 零依赖 Node.js ESM + follow-builders 融合 + Reading OS 联动 + 飞书交互卡片 + GitHub Actions 09:00 云端推送",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "fetch": "node scripts/fetch-feeds.mjs",
+    "daily": "node scripts/run-daily.mjs --include-ai-builders",
+    "dry-run": "node scripts/run-daily.mjs --dry-run --include-ai-builders",
+    "sync-context": "node scripts/bridge-to-reading.mjs --sync-context",
+    "list": "node scripts/bridge-to-reading.mjs --list",
+    "exam-cases": "node scripts/bridge-to-reading.mjs --exam-cases"
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "version": "2.0.0",
+  "priorityOrder": [
+    "P1_TECH_AI_EARNINGS",
+    "P2_MARKETS_MEMOS",
+    "P3_MACRO_CENTRAL_BANKS",
+    "P4_FINTECH_QUANT_CRYPTO"
+  ],
+  "quotas": {
+    "P1_TECH_AI_EARNINGS": 7,
+    "P2_MARKETS_MEMOS": 6,
+    "P3_MACRO_CENTRAL_BANKS": 5,
+    "P4_FINTECH_QUANT_CRYPTO": 2
+  },
+  "tierMeta": {
+    "P1_TECH_AI_EARNINGS": {
+      "label": "P1｜科技与 AI 产业投研 · 头部财报",
+      "weight": 4
+    },
+    "P2_MARKETS_MEMOS": {
+      "label": "P2｜美港 A 股市场 · 顶级机构/投资人备忘录",
+      "weight": 3
+    },
+    "P3_MACRO_CENTRAL_BANKS": {
+      "label": "P3｜宏观经济与全球央行政策",
+      "weight": 2
+    },
+    "P4_FINTECH_QUANT_CRYPTO": {
+      "label": "P4｜金融科技 · 量化 · 加密前沿（精选）",
+      "weight": 1
+    }
+  },
+  "secCompanies": [
+    { "ticker": "NVDA", "name": "NVIDIA", "cik": "0001045810", "tier": "P1_TECH_AI_EARNINGS", "forms": ["10-K", "10-Q", "8-K"] },
+    { "ticker": "MSFT", "name": "Microsoft", "cik": "0000789019", "tier": "P1_TECH_AI_EARNINGS", "forms": ["10-K", "10-Q", "8-K"] },
+    { "ticker": "AAPL", "name": "Apple", "cik": "0000320193", "tier": "P1_TECH_AI_EARNINGS", "forms": ["10-K", "10-Q", "8-K"] },
+    { "ticker": "GOOGL", "name": "Alphabet", "cik": "0001652044", "tier": "P1_TECH_AI_EARNINGS", "forms": ["10-K", "10-Q", "8-K"] },
+    { "ticker": "AMZN", "name": "Amazon", "cik": "0001018724", "tier": "P1_TECH_AI_EARNINGS", "forms": ["10-K", "10-Q", "8-K"] },
+    { "ticker": "META", "name": "Meta Platforms", "cik": "0001326801", "tier": "P1_TECH_AI_EARNINGS", "forms": ["10-K", "10-Q", "8-K"] },
+    { "ticker": "TSM", "name": "TSMC", "cik": "0001046179", "tier": "P1_TECH_AI_EARNINGS", "forms": ["20-F", "6-K"] },
+    { "ticker": "AVGO", "name": "Broadcom", "cik": "0001730168", "tier": "P1_TECH_AI_EARNINGS", "forms": ["10-K", "10-Q", "8-K"] },
+    { "ticker": "ORCL", "name": "Oracle", "cik": "0001341439", "tier": "P1_TECH_AI_EARNINGS", "forms": ["10-K", "10-Q", "8-K"] },
+    { "ticker": "BRK-B", "name": "Berkshire Hathaway", "cik": "0001067983", "tier": "P2_MARKETS_MEMOS", "forms": ["10-K", "10-Q", "8-K", "13F-HR"] },
+    { "ticker": "JPM", "name": "JPMorgan Chase", "cik": "0000019617", "tier": "P2_MARKETS_MEMOS", "forms": ["10-K", "10-Q", "8-K"] },
+    { "ticker": "GS", "name": "Goldman Sachs", "cik": "0000886982", "tier": "P2_MARKETS_MEMOS", "forms": ["10-K", "10-Q", "8-K"] }
+  ],
+  "rssSources": [
+    {
+      "id": "semianalysis",
+      "name": "SemiAnalysis",
+      "tier": "P1_TECH_AI_EARNINGS",
+      "kind": "deep_research",
+      "url": "https://www.semianalysis.com/feed",
+      "lookbackHours": 168,
+      "maxItems": 2,
+      "deepReadCandidate": true
+    },
+    {
+      "id": "stratechery",
+      "name": "Stratechery",
+      "tier": "P1_TECH_AI_EARNINGS",
+      "kind": "deep_research",
+      "url": "https://stratechery.com/feed/",
+      "lookbackHours": 168,
+      "maxItems": 2,
+      "excludeTitleRegex": "\\b(Lakers|MLB|NBA|NFL|NHL|ESPN|Sports)\\b",
+      "deepReadCandidate": true
+    },
+    {
+      "id": "fabricated-knowledge",
+      "name": "Fabricated Knowledge",
+      "tier": "P1_TECH_AI_EARNINGS",
+      "kind": "deep_research",
+      "url": "https://www.fabricatedknowledge.com/feed",
+      "lookbackHours": 168,
+      "maxItems": 2,
+      "deepReadCandidate": true
+    },
+    {
+      "id": "benedict-evans",
+      "name": "Benedict Evans",
+      "tier": "P1_TECH_AI_EARNINGS",
+      "kind": "deep_research",
+      "url": "https://www.ben-evans.com/benedictevans?format=rss",
+      "lookbackHours": 168,
+      "maxItems": 2,
+      "deepReadCandidate": true
+    },
+    {
+      "id": "not-boring",
+      "name": "Not Boring",
+      "tier": "P1_TECH_AI_EARNINGS",
+      "kind": "deep_research",
+      "url": "https://www.notboring.co/feed",
+      "lookbackHours": 168,
+      "maxItems": 1,
+      "excludeTitleRegex": "^Weekly Dose of Optimism",
+      "deepReadCandidate": true
+    },
+    {
+      "id": "cnbc-tech",
+      "name": "CNBC Tech",
+      "tier": "P1_TECH_AI_EARNINGS",
+      "kind": "wire",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910",
+      "lookbackHours": 36,
+      "maxItems": 3,
+      "deepReadCandidate": false
+    },
+    {
+      "id": "acquired-podcast",
+      "name": "Acquired Podcast",
+      "tier": "P1_TECH_AI_EARNINGS",
+      "kind": "podcast",
+      "url": "https://feeds.transistor.fm/acquired",
+      "lookbackHours": 336,
+      "maxItems": 1,
+      "deepReadCandidate": true
+    },
+    {
+      "id": "invest-like-the-best",
+      "name": "Invest Like the Best",
+      "tier": "P1_TECH_AI_EARNINGS",
+      "kind": "podcast",
+      "url": "https://feeds.megaphone.fm/investlikethebest",
+      "lookbackHours": 168,
+      "maxItems": 1,
+      "deepReadCandidate": true
+    },
+    {
+      "id": "all-in-podcast",
+      "name": "All-In Podcast",
+      "tier": "P1_TECH_AI_EARNINGS",
+      "kind": "podcast",
+      "url": "https://feeds.libsyn.com/254861/rss",
+      "lookbackHours": 168,
+      "maxItems": 1,
+      "deepReadCandidate": false
+    },
+    {
+      "id": "ft-markets",
+      "name": "Financial Times Markets",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "deep_research",
+      "url": "https://www.ft.com/markets?format=rss",
+      "lookbackHours": 48,
+      "maxItems": 2,
+      "deepReadCandidate": true
+    },
+    {
+      "id": "economist-finance",
+      "name": "The Economist (Finance & Economics)",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "deep_research",
+      "url": "https://www.economist.com/finance-and-economics/rss.xml",
+      "lookbackHours": 120,
+      "maxItems": 2,
+      "deepReadCandidate": true
+    },
+    {
+      "id": "damodaran",
+      "name": "Aswath Damodaran (Musings on Markets)",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "investor_memo",
+      "url": "https://aswathdamodaran.blogspot.com/feeds/posts/default?alt=rss",
+      "lookbackHours": 336,
+      "maxItems": 2,
+      "excludeTitleRegex": "(My (Spring|Fall|Summer) \\d{4} Classes|Welcome to my class|Class Announcements)",
+      "deepReadCandidate": true
+    },
+    {
+      "id": "klement-investing",
+      "name": "Klement on Investing (CFA)",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "investor_memo",
+      "url": "https://klementoninvesting.substack.com/feed",
+      "lookbackHours": 120,
+      "maxItems": 1,
+      "excludeTitleRegex": "(Christmas Edition|Holiday Edition|Weekend Reading)",
+      "deepReadCandidate": true
+    },
+    {
+      "id": "hkex-news",
+      "name": "HKEX 港交所官方公告",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "official_exchange",
+      "url": "https://www.hkex.com.hk/Services/RSS-Feeds/News-Releases?sc_lang=zh-HK",
+      "lookbackHours": 72,
+      "maxItems": 2,
+      "deepReadCandidate": false
+    },
+    {
+      "id": "odd-lots-podcast",
+      "name": "Bloomberg Odd Lots",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "podcast",
+      "url": "https://www.omnycontent.com/d/playlist/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/982f5071-765c-403d-969d-ae27003a8d83/podcast.rss",
+      "lookbackHours": 120,
+      "maxItems": 1,
+      "deepReadCandidate": true
+    },
+    {
+      "id": "cnbc-finance",
+      "name": "CNBC Finance",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "wire",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "lookbackHours": 36,
+      "maxItems": 2,
+      "deepReadCandidate": false
+    },
+    {
+      "id": "institutional-memos-gnews",
+      "name": "Oaktree / Bridgewater / BlackRock 公开备忘录",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "investor_memo",
+      "url": "https://news.google.com/rss/search?q=site:oaktreecapital.com/insights+OR+site:bridgewater.com/research-and-insights+OR+site:blackrock.com/corporate/insights/blackrock-investment-institute+when:14d&hl=en-US&gl=US&ceid=US:en",
+      "lookbackHours": 336,
+      "maxItems": 2,
+      "sequential": true,
+      "deepReadCandidate": true
+    },
+    {
+      "id": "reuters-markets-gnews",
+      "name": "Reuters Markets & Earnings",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "wire",
+      "url": "https://news.google.com/rss/search?q=site:reuters.com+markets+OR+earnings+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "lookbackHours": 36,
+      "maxItems": 2,
+      "sequential": true,
+      "deepReadCandidate": false
+    },
+    {
+      "id": "fed-monetary",
+      "name": "Federal Reserve FOMC 货币政策公告",
+      "tier": "P3_MACRO_CENTRAL_BANKS",
+      "kind": "central_bank",
+      "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+      "lookbackHours": 240,
+      "maxItems": 2,
+      "deepReadCandidate": true
+    },
+    {
+      "id": "fed-speeches",
+      "name": "Federal Reserve 官员讲话",
+      "tier": "P3_MACRO_CENTRAL_BANKS",
+      "kind": "central_bank",
+      "url": "https://www.federalreserve.gov/feeds/speeches.xml",
+      "lookbackHours": 120,
+      "maxItems": 2,
+      "deepReadCandidate": true
+    },
+    {
+      "id": "boj-whatsnew",
+      "name": "Bank of Japan 日本央行官方发布",
+      "tier": "P3_MACRO_CENTRAL_BANKS",
+      "kind": "central_bank",
+      "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+      "lookbackHours": 96,
+      "maxItems": 2,
+      "includeRegex": "(Monetary Policy|Outlook for Economic Activity|Speech|Summary of Opinions|Flow of Funds|Tankan|Financial System Report|Interest Rate|Inflation|Exports|Yield|Liquidity)",
+      "deepReadCandidate": false
+    },
+    {
+      "id": "bis-speeches",
+      "name": "BIS 国际清算银行（主要央行行长讲话）",
+      "tier": "P3_MACRO_CENTRAL_BANKS",
+      "kind": "central_bank",
+      "url": "https://www.bis.org/doclist/cbspeeches.rss",
+      "lookbackHours": 120,
+      "maxItems": 2,
+      "includeRegex": "(Federal Reserve|European Central Bank|\\bECB\\b|Bank of Japan|People's Bank of China|Bank of England|Swiss National Bank|Bank of Canada|Reserve Bank of Australia|Hong Kong Monetary Authority|Monetary Authority of Singapore|Deutsche Bundesbank|Banque de France|BIS General Manager|Lagarde|Powell|Ueda|Bailey|Pan Gongsheng|Nagel|Villeroy|Waller|Williams|Bowman)",
+      "deepReadCandidate": true
+    },
+    {
+      "id": "bis-research",
+      "name": "BIS 国际清算银行工作论文",
+      "tier": "P3_MACRO_CENTRAL_BANKS",
+      "kind": "deep_research",
+      "url": "https://www.bis.org/doclist/wppubls.rss",
+      "lookbackHours": 168,
+      "maxItems": 1,
+      "deepReadCandidate": true
+    },
+    {
+      "id": "ecb-press",
+      "name": "ECB 欧洲央行公告",
+      "tier": "P3_MACRO_CENTRAL_BANKS",
+      "kind": "central_bank",
+      "url": "https://www.ecb.europa.eu/rss/press.html",
+      "lookbackHours": 72,
+      "maxItems": 1,
+      "deepReadCandidate": false
+    },
+    {
+      "id": "fred-blog",
+      "name": "St. Louis Fed FRED Blog",
+      "tier": "P3_MACRO_CENTRAL_BANKS",
+      "kind": "deep_research",
+      "url": "https://fredblog.stlouisfed.org/feed/",
+      "lookbackHours": 168,
+      "maxItems": 1,
+      "deepReadCandidate": true
+    },
+    {
+      "id": "cn-macro-gnews",
+      "name": "中国宏观与监管动态（央行/统计局/证监会/财政部）",
+      "tier": "P3_MACRO_CENTRAL_BANKS",
+      "kind": "macro_cn",
+      "url": "https://news.google.com/rss/search?q=(%E5%A4%AE%E8%A1%8C+OR+%E7%BB%9F%E8%AE%A1%E5%B1%80+OR+%E8%AF%81%E7%9B%91%E4%BC%9A+OR+%E8%B4%A2%E6%94%BF%E9%83%A8+OR+%E9%99%8D%E5%87%86+OR+LPR)+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+      "lookbackHours": 48,
+      "maxItems": 2,
+      "sequential": true,
+      "deepReadCandidate": false
+    },
+    {
+      "id": "net-interest",
+      "name": "Net Interest (Marc Rubinstein)",
+      "tier": "P4_FINTECH_QUANT_CRYPTO",
+      "kind": "deep_research",
+      "url": "https://www.netinterest.co/feed",
+      "lookbackHours": 168,
+      "maxItems": 1,
+      "deepReadCandidate": true
+    },
+    {
+      "id": "quantpedia",
+      "name": "Quantpedia",
+      "tier": "P4_FINTECH_QUANT_CRYPTO",
+      "kind": "deep_research",
+      "url": "https://quantpedia.com/feed/",
+      "lookbackHours": 168,
+      "maxItems": 1,
+      "deepReadCandidate": true
+    },
+    {
+      "id": "a16z-crypto",
+      "name": "a16z Crypto",
+      "tier": "P4_FINTECH_QUANT_CRYPTO",
+      "kind": "deep_research",
+      "url": "https://a16zcrypto.com/feed/",
+      "lookbackHours": 168,
+      "maxItems": 1,
+      "deepReadCandidate": false
+    }
+  ]
+}

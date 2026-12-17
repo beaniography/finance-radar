@@ -1,0 +1,144 @@
+{
+  "version": "1.1.0",
+  "syncedAt": "2026-12-17T10:12:20.383Z",
+  "source": "live_vault",
+  "ownerTrack": "投资决策与宏观商业（金融 + 经济学 + 心理学 + 系统思维为主轴）",
+  "quarterGoal": "2026 Q4 – 2027 Q1：建立以底层投资决策、科技/AI 产业估值逻辑、宏观流动性周期与认知防偏为核心的芒格多元思维网格",
+  "quarterCoreQuestions": [
+    "科技/AI 资本开支周期中，如何区分真正具备长期护城河与定价权的公司和纯粹叙事泡沫？",
+    "宏观利率、信用周期与财政/央行政策变化如何逐级传导至美股、港股与 A 股资产定价？",
+    "在信息高度噪音化的市场里，如何识别并阻断自身最常见的认知偏误（叙事谬误、社会认同、损失厌恶）？"
+  ],
+  "wip": {
+    "activeCount": 1,
+    "maxActiveWip": 3,
+    "slotsRemaining": 2,
+    "overLimit": false
+  },
+  "lindyBalance": {
+    "classicCount": 1,
+    "frontierCount": 0,
+    "classicRatio": 1,
+    "frontierRatio": 0,
+    "imbalanced": false
+  },
+  "dueReviewsCount": 0,
+  "activeBooks": [
+    {
+      "id": "book-ang-asset-management-core7",
+      "title": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
+      "author": "安德鲁·昂 (Andrew Ang)",
+      "category": "classic",
+      "readingMode": "pre_digested",
+      "modelIds": [
+        "fe-incentives",
+        "fe-credit-liquidity-cycle",
+        "fe-asymmetry",
+        "mp-expected-value-kelly",
+        "pc-loss-aversion"
+      ]
+    }
+  ],
+  "topicWatches": [
+    {
+      "hid": "ho-20261217-002",
+      "from": "reading-planner",
+      "title": "Sprint 1 实战印证：信用/流动性周期 + 机构激励偏误与群体一致预期案例",
+      "modelIds": [
+        "fe-credit-liquidity-cycle",
+        "fe-incentives",
+        "pc-incentive-caused-bias",
+        "pc-inversion"
+      ],
+      "note": "用户正在双轨精读《资产管理》与《穷查理宝典》（2026-12-17 至 2026-12-31）。早报筛选时请优先标出：央行/信用周期拐点、头部机构2027展望（如Oaktree）、卖方/管理层激励错位或市场一致预期极度拥挤案例，供 book-coach Level 3 实战考评迁移使用（筑基期经典未满3本暂不占WIP）。"
+    }
+  ],
+  "topGapModels": [
+    {
+      "modelId": "fe-moat-unit-econ",
+      "modelName": "护城河与单位经济模型",
+      "domainId": "finance-economics",
+      "domainName": "金融与经济学",
+      "status": "unexplored",
+      "priorityScore": 3.78
+    },
+    {
+      "modelId": "fe-opportunity-cost",
+      "modelName": "机会成本与资本配置",
+      "domainId": "finance-economics",
+      "domainName": "金融与经济学",
+      "status": "unexplored",
+      "priorityScore": 3.78
+    },
+    {
+      "modelId": "pc-inversion",
+      "modelName": "逆向思维（Inversion）",
+      "domainId": "psychology-cognition",
+      "domainName": "心理学与认知偏差",
+      "status": "unexplored",
+      "priorityScore": 3.36
+    },
+    {
+      "modelId": "pc-incentive-caused-bias",
+      "modelName": "激励引起的偏误与铁锤人倾向",
+      "domainId": "psychology-cognition",
+      "domainName": "心理学与认知偏差",
+      "status": "unexplored",
+      "priorityScore": 3.36
+    },
+    {
+      "modelId": "sp-feedback-loops",
+      "modelName": "正负反馈回路与时滞",
+      "domainId": "systems-physics",
+      "domainName": "系统思维与物理工程",
+      "status": "unexplored",
+      "priorityScore": 3.22
+    },
+    {
+      "modelId": "sp-margin-of-safety",
+      "modelName": "工程冗余与安全边际",
+      "domainId": "systems-physics",
+      "domainName": "系统思维与物理工程",
+      "status": "unexplored",
+      "priorityScore": 3.22
+    }
+  ],
+  "modelNameMap": {
+    "fe-incentives": "激励机制与代理成本",
+    "fe-moat-unit-econ": "护城河与单位经济模型",
+    "fe-opportunity-cost": "机会成本与资本配置",
+    "fe-credit-liquidity-cycle": "信用与流动性周期",
+    "fe-expectation-gap": "二阶思维与预期差",
+    "fe-valuation-dcf": "内在价值与自由现金流折现",
+    "fe-capital-cycle": "供给侧资本周期",
+    "fe-asymmetry": "风险收益不对称与反脆弱",
+    "pc-inversion": "逆向思维（Inversion）",
+    "pc-incentive-caused-bias": "激励引起的偏误与铁锤人倾向",
+    "pc-social-proof": "社会认同与羊群效应",
+    "pc-loss-aversion": "损失厌恶与沉没成本",
+    "pc-narrative-fallacy": "叙事谬误与事后诸葛亮",
+    "pc-confirmation-consistency": "确认偏误与承诺一致倾向",
+    "pc-lollapalooza": "Lollapalooza 叠加效应",
+    "sp-feedback-loops": "正负反馈回路与时滞",
+    "sp-margin-of-safety": "工程冗余与安全边际",
+    "sp-critical-mass": "临界质量与相变拐点",
+    "sp-bottleneck-toc": "约束理论与系统瓶颈",
+    "sp-first-principles": "第一性原理与类比陷阱",
+    "sp-entropy-decay": "熵增与组织衰退",
+    "mp-bayesian-updating": "贝叶斯更新与基础比率",
+    "mp-expected-value-kelly": "期望值、赔率与凯利仓位",
+    "mp-power-law-fat-tail": "幂律分布与肥尾风险",
+    "mp-compounding": "复利与非必要中断原则",
+    "mp-mean-reversion": "均值回归与结构性漂移区分",
+    "mp-ergodicity": "遍历性与幸存者偏差",
+    "be-red-queen": "红皇后效应与军备竞赛",
+    "be-niche-ecosystem": "生态位分化与商业共生",
+    "be-path-dependence": "路径依赖与锁定效应",
+    "be-lindy-effect": "林迪效应（筛选经典阅读的底层定律）",
+    "hg-nash-equilibrium": "纳什均衡与囚徒困境",
+    "hg-principal-agent-signaling": "信息不对称与高成本信号",
+    "hg-tech-bubble-history": "技术革命与金融泡沫周期（佩雷斯框架）",
+    "hg-geopolitics-regulation": "地缘政治、监管与制度变迁",
+    "hg-skin-in-the-game": "风险共担（Skin in the Game）"
+  }
+}
