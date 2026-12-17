@@ -1,13 +1,13 @@
 {
   "status": "ok",
-  "dateBeijing": "2026-12-17",
-  "generatedAt": "2026-12-17T10:12:38.963Z",
-  "dryRun": true,
+  "dateBeijing": "2026-12-18",
+  "generatedAt": "2026-12-17T17:28:37.722Z",
+  "dryRun": false,
   "includeAiBuilders": true,
-  "summaryMode": "deterministic_fallback",
-  "summaryReason": "未配置 LLM_API_KEY，已自动切换为确定性结构化直出（配置后可开启 AI 深度研判）",
+  "summaryMode": "llm",
+  "summaryReason": null,
   "fetchStats": {
-    "totalCollectedBeforeQuota": 41,
+    "totalCollectedBeforeQuota": 40,
     "totalSelected": 24,
     "perTier": {
       "P1_TECH_AI_EARNINGS": 7,
@@ -16,7 +16,7 @@
       "P4_FINTECH_QUANT_CRYPTO": 2,
       "AI_BUILDERS_FRONTIER": 4
     },
-    "errorCount": 0
+    "errorCount": 2
   },
   "inputGate": {
     "passedCount": 24,
@@ -27,46 +27,47 @@
     "violations": [],
     "warnings": [],
     "metrics": {
-      "charLength": 8910,
-      "citedUrlCount": 24,
+      "charLength": 5447,
+      "citedUrlCount": 23,
       "hallucinatedUrlCount": 0
     }
   },
-  "errors": [],
+  "errors": [
+    "Klement on Investing (CFA): Klement on Investing (CFA) HTTP 403",
+    "St. Louis Fed FRED Blog: The operation was aborted due to timeout"
+  ],
   "readingBridge": {
     "deepReadRecommendation": {
-      "uid": "f1bbc3fa2d28ecb5f083",
-      "title": "Inflation, households, and central banks around the world",
-      "sourceName": "BIS 国际清算银行工作论文",
-      "url": "https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world",
-      "tier": "P3_MACRO_CENTRAL_BANKS",
-      "estimatedDifficulty": "L3",
-      "recommendedMode": "pre_digested",
-      "recommendedModeLabel": "② 先吃透搭脚手架（pre_digested）",
+      "uid": "589499c94e94896e3f1a",
+      "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+      "sourceName": "Stratechery",
+      "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+      "tier": "P1_TECH_AI_EARNINGS",
+      "estimatedDifficulty": "L2",
+      "recommendedMode": "raw_immersion",
+      "recommendedModeLabel": "① 原文直读（raw_immersion）",
       "mungerModelIds": [
-        "fe-credit-liquidity-cycle",
-        "fe-expectation-gap",
-        "sp-feedback-loops"
+        "fe-moat-unit-econ",
+        "fe-incentives"
       ],
       "mungerModelNames": [
-        "信用与流动性周期",
-        "二阶思维与预期差",
-        "正负反馈回路与时滞"
+        "护城河与单位经济模型",
+        "激励机制与代理成本"
       ],
       "activeBookMatches": [
         {
           "bookId": "book-ang-asset-management-core7",
           "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
           "overlapModelIds": [
-            "fe-credit-liquidity-cycle"
+            "fe-incentives"
           ],
           "overlapModelNames": [
-            "信用与流动性周期"
+            "激励机制与代理成本"
           ]
         }
       ],
       "gapModelIds": [
-        "sp-feedback-loops"
+        "fe-moat-unit-econ"
       ],
       "triageGateHint": "WIP 空位 2/3（可入队）｜建议回电脑发给 book-coach 分诊并按需归档"
     },
@@ -87,23 +88,23 @@
         "examPromptHint": "用你在读的 《资产管理：因子投资的系统方法》（7章核心主干切片） 中的「风险收益不对称与反脆弱」模型，3~5 句推演「2027 Investment Outlook - Oaktree Capital Management」的真实定价与风控含义。"
       },
       {
-        "uid": "bd1d16ef455f4d0422bb",
-        "title": "FOMC Summary of Economic Projections, December 2026",
-        "sourceName": "St. Louis Fed FRED Blog",
-        "url": "https://fred.stlouisfed.org/blog/2026/12/fomc-summary-of-economic-projections-december-2026",
+        "uid": "52c165849e45caf7dbb6",
+        "title": "Weekly market commentary - BlackRock",
+        "sourceName": "Oaktree / Bridgewater / BlackRock 公开备忘录",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkJPa3I0ekJyVEI0RFJhY210TmplVHJZQ0xJNy1qenNkc0lMMHk0TmZwdDV1TEVZNmJoV3dfVlNTT3UyZHE5Q01SdmQ4eDd4WjAzZVhFMFB3VUd5QjlYXzZ5MWFRYzdIQVRVM1JMZXNyQ05aTExrejM4cHdBSktKSlJOOWxkY0V4YkNRRDZZTzlDZUYzZHlUWXdhTFUxNXJSNXc?oc=5",
         "targetBookId": "book-ang-asset-management-core7",
         "targetBookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
         "overlapModelIds": [
-          "fe-credit-liquidity-cycle"
+          "fe-asymmetry"
         ],
         "overlapModelNames": [
-          "信用与流动性周期"
+          "风险收益不对称与反脆弱"
         ],
-        "examPromptHint": "用你在读的 《资产管理：因子投资的系统方法》（7章核心主干切片） 中的「信用与流动性周期」模型，3~5 句推演「FOMC Summary of Economic Projections, December 2026」的真实定价与风控含义。"
+        "examPromptHint": "用你在读的 《资产管理：因子投资的系统方法》（7章核心主干切片） 中的「风险收益不对称与反脆弱」模型，3~5 句推演「Weekly market commentary - BlackRock」的真实定价与风控含义。"
       }
     ],
     "plannerPulse": {
-      "contextSource": "live_vault",
+      "contextSource": "cloud_snapshot",
       "syncedAt": "2026-12-17T10:12:20.383Z",
       "wipSummary": "1/3",
       "lindySummary": "经典 100% / 前沿 0%",
@@ -125,6 +126,33 @@
     }
   },
   "items": [
+    {
+      "uid": "fffdf40b479ccd1a7c09",
+      "sourceId": "sec-tsm",
+      "sourceName": "SEC EDGAR (TSM)",
+      "tier": "P1_TECH_AI_EARNINGS",
+      "kind": "sec_filing",
+      "deepReadCandidate": false,
+      "title": "[SEC 6-K] TSMC (TSM) 提交监管文件（报告期 2026-12-17）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "snippet": "表单类型: 6-K; 申报日: 2026-12-17; 说明: 6-K",
+      "readingTags": {
+        "mungerModelIds": [
+          "fe-capital-cycle",
+          "hg-geopolitics-regulation"
+        ],
+        "mungerModelNames": [
+          "供给侧资本周期",
+          "地缘政治、监管与制度变迁"
+        ],
+        "activeBookMatches": [],
+        "watchMatches": [],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L3",
+        "recommendedMode": "pre_digested"
+      }
+    },
     {
       "uid": "ead7bffbdbc76725fe0f",
       "sourceId": "sec-tsm",
@@ -207,28 +235,54 @@
       }
     },
     {
-      "uid": "ab93ff56c4476ad8e7d3",
-      "sourceId": "sec-orcl",
-      "sourceName": "SEC EDGAR (ORCL)",
+      "uid": "589499c94e94896e3f1a",
+      "sourceId": "stratechery",
+      "sourceName": "Stratechery",
       "tier": "P1_TECH_AI_EARNINGS",
-      "kind": "sec_filing",
-      "deepReadCandidate": false,
-      "title": "[SEC 8-K] Oracle (ORCL) 提交监管文件（报告期 2026-12-14）",
-      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "snippet": "表单类型: 8-K; 申报日: 2026-12-14; 说明: 8-K",
+      "kind": "deep_research",
+      "deepReadCandidate": true,
+      "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+      "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+      "publishedAt": "2026-12-17T11:00:00.000Z",
+      "snippet": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
       "readingTags": {
         "mungerModelIds": [
-          "hg-geopolitics-regulation"
+          "fe-moat-unit-econ",
+          "fe-incentives"
         ],
         "mungerModelNames": [
-          "地缘政治、监管与制度变迁"
+          "护城河与单位经济模型",
+          "激励机制与代理成本"
         ],
-        "activeBookMatches": [],
-        "watchMatches": [],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L3",
-        "recommendedMode": "pre_digested"
+        "activeBookMatches": [
+          {
+            "bookId": "book-ang-asset-management-core7",
+            "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
+            "overlapModelIds": [
+              "fe-incentives"
+            ],
+            "overlapModelNames": [
+              "激励机制与代理成本"
+            ]
+          }
+        ],
+        "watchMatches": [
+          {
+            "hid": "ho-20261217-002",
+            "title": "Sprint 1 实战印证：信用/流动性周期 + 机构激励偏误与群体一致预期案例",
+            "overlapModelIds": [
+              "fe-incentives"
+            ],
+            "overlapModelNames": [
+              "激励机制与代理成本"
+            ]
+          }
+        ],
+        "gapModelIds": [
+          "fe-moat-unit-econ"
+        ],
+        "estimatedDifficulty": "L2",
+        "recommendedMode": "raw_immersion"
       }
     },
     {
@@ -250,31 +304,6 @@
         "mungerModelNames": [
           "技术革命与金融泡沫周期（佩雷斯框架）",
           "红皇后效应与军备竞赛"
-        ],
-        "activeBookMatches": [],
-        "watchMatches": [],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L2",
-        "recommendedMode": "raw_immersion"
-      }
-    },
-    {
-      "uid": "6748aaa48fc03ccf0038",
-      "sourceId": "stratechery",
-      "sourceName": "Stratechery",
-      "tier": "P1_TECH_AI_EARNINGS",
-      "kind": "deep_research",
-      "deepReadCandidate": true,
-      "title": "AI Computers",
-      "url": "https://stratechery.com/2026/ai-computers/",
-      "publishedAt": "2026-12-14T11:45:43.000Z",
-      "snippet": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
-      "readingTags": {
-        "mungerModelIds": [
-          "hg-tech-bubble-history"
-        ],
-        "mungerModelNames": [
-          "技术革命与金融泡沫周期（佩雷斯框架）"
         ],
         "activeBookMatches": [],
         "watchMatches": [],
@@ -309,6 +338,81 @@
       }
     },
     {
+      "uid": "f365690ca60fc5e8d5cd",
+      "sourceId": "ft-markets",
+      "sourceName": "Financial Times Markets",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "deep_research",
+      "deepReadCandidate": true,
+      "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+      "url": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-17T16:57:12.000Z",
+      "snippet": "Nvidia leads way higher after weeks of volatile trading on Wall Street",
+      "readingTags": {
+        "mungerModelIds": [
+          "fe-expectation-gap"
+        ],
+        "mungerModelNames": [
+          "二阶思维与预期差"
+        ],
+        "activeBookMatches": [],
+        "watchMatches": [],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L2",
+        "recommendedMode": "raw_immersion"
+      }
+    },
+    {
+      "uid": "5028bff3eeea759f9d23",
+      "sourceId": "ft-markets",
+      "sourceName": "Financial Times Markets",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "deep_research",
+      "deepReadCandidate": true,
+      "title": "Is the market too bearish on oil?",
+      "url": "https://www.ft.com/content/9e4dd02c-427a-4efd-b92a-b1d263303ad2?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-17T12:00:02.000Z",
+      "snippet": "Brent crude prices have fallen to a four-month low, but traders may be underestimating the potential for another supply shock",
+      "readingTags": {
+        "mungerModelIds": [
+          "fe-capital-cycle"
+        ],
+        "mungerModelNames": [
+          "供给侧资本周期"
+        ],
+        "activeBookMatches": [],
+        "watchMatches": [],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L2",
+        "recommendedMode": "raw_immersion"
+      }
+    },
+    {
+      "uid": "318d421f1ab24f276dea",
+      "sourceId": "economist-finance",
+      "sourceName": "The Economist (Finance & Economics)",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "deep_research",
+      "deepReadCandidate": true,
+      "title": "AI will redraw the boundaries of companies",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+      "publishedAt": "2026-12-17T10:26:02.000Z",
+      "snippet": "But how, exactly?",
+      "readingTags": {
+        "mungerModelIds": [
+          "fe-expectation-gap"
+        ],
+        "mungerModelNames": [
+          "二阶思维与预期差"
+        ],
+        "activeBookMatches": [],
+        "watchMatches": [],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L2",
+        "recommendedMode": "pre_digested"
+      }
+    },
+    {
       "uid": "863ec1b7a0d37dc3aa89",
       "sourceId": "economist-finance",
       "sourceName": "The Economist (Finance & Economics)",
@@ -334,108 +438,6 @@
       }
     },
     {
-      "uid": "04e267df91102153926d",
-      "sourceId": "ft-markets",
-      "sourceName": "Financial Times Markets",
-      "tier": "P2_MARKETS_MEMOS",
-      "kind": "deep_research",
-      "deepReadCandidate": true,
-      "title": "Europe’s monetary plumbing",
-      "url": "https://www.ft.com/content/d7d65b4f-bce8-44ab-89ef-91538baa852c?syn-25a6b1a6=1",
-      "publishedAt": "2026-12-17T06:30:06.000Z",
-      "snippet": "Plus, the tightening US job market",
-      "readingTags": {
-        "mungerModelIds": [
-          "sp-feedback-loops"
-        ],
-        "mungerModelNames": [
-          "正负反馈回路与时滞"
-        ],
-        "activeBookMatches": [],
-        "watchMatches": [],
-        "gapModelIds": [
-          "sp-feedback-loops"
-        ],
-        "estimatedDifficulty": "L2",
-        "recommendedMode": "raw_immersion"
-      }
-    },
-    {
-      "uid": "e54ece0cf99bebb87912",
-      "sourceId": "ft-markets",
-      "sourceName": "Financial Times Markets",
-      "tier": "P2_MARKETS_MEMOS",
-      "kind": "deep_research",
-      "deepReadCandidate": true,
-      "title": "Reliance and Repsol join forces to drill Venezuelan oil",
-      "url": "https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1",
-      "publishedAt": "2026-12-17T06:26:43.000Z",
-      "snippet": "Indian-Spanish partnership comes as US pushes to revive production in South American country",
-      "readingTags": {
-        "mungerModelIds": [
-          "fe-expectation-gap"
-        ],
-        "mungerModelNames": [
-          "二阶思维与预期差"
-        ],
-        "activeBookMatches": [],
-        "watchMatches": [],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L2",
-        "recommendedMode": "raw_immersion"
-      }
-    },
-    {
-      "uid": "a53f8a3496e43f0ebef4",
-      "sourceId": "economist-finance",
-      "sourceName": "The Economist (Finance & Economics)",
-      "tier": "P2_MARKETS_MEMOS",
-      "kind": "deep_research",
-      "deepReadCandidate": true,
-      "title": "How the Grinch stole China’s consumer spending",
-      "url": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
-      "publishedAt": "2026-12-16T15:57:25.000Z",
-      "snippet": "A crackdown on fun is hurting the economy",
-      "readingTags": {
-        "mungerModelIds": [
-          "hg-geopolitics-regulation"
-        ],
-        "mungerModelNames": [
-          "地缘政治、监管与制度变迁"
-        ],
-        "activeBookMatches": [],
-        "watchMatches": [],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L2",
-        "recommendedMode": "pre_digested"
-      }
-    },
-    {
-      "uid": "8b0ab6010c6742b0806d",
-      "sourceId": "klement-investing",
-      "sourceName": "Klement on Investing (CFA)",
-      "tier": "P2_MARKETS_MEMOS",
-      "kind": "investor_memo",
-      "deepReadCandidate": true,
-      "title": "Circular financing in two charts",
-      "url": "https://klementoninvesting.substack.com/p/circular-financing-in-two-charts",
-      "publishedAt": "2026-12-16T07:00:47.000Z",
-      "snippet": "Today is the last serious chart of the year before I pack up my bags and enjoy the rest of December.",
-      "readingTags": {
-        "mungerModelIds": [
-          "fe-expectation-gap"
-        ],
-        "mungerModelNames": [
-          "二阶思维与预期差"
-        ],
-        "activeBookMatches": [],
-        "watchMatches": [],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L2",
-        "recommendedMode": "raw_immersion"
-      }
-    },
-    {
       "uid": "9d803bbeb58bdc0ada21",
       "sourceId": "institutional-memos-gnews",
       "sourceName": "Oaktree / Bridgewater / BlackRock 公开备忘录",
@@ -453,6 +455,42 @@
         ],
         "mungerModelNames": [
           "二阶思维与预期差",
+          "风险收益不对称与反脆弱"
+        ],
+        "activeBookMatches": [
+          {
+            "bookId": "book-ang-asset-management-core7",
+            "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
+            "overlapModelIds": [
+              "fe-asymmetry"
+            ],
+            "overlapModelNames": [
+              "风险收益不对称与反脆弱"
+            ]
+          }
+        ],
+        "watchMatches": [],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L2",
+        "recommendedMode": "raw_immersion"
+      }
+    },
+    {
+      "uid": "52c165849e45caf7dbb6",
+      "sourceId": "institutional-memos-gnews",
+      "sourceName": "Oaktree / Bridgewater / BlackRock 公开备忘录",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "investor_memo",
+      "deepReadCandidate": true,
+      "title": "Weekly market commentary - BlackRock",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkJPa3I0ekJyVEI0RFJhY210TmplVHJZQ0xJNy1qenNkc0lMMHk0TmZwdDV1TEVZNmJoV3dfVlNTT3UyZHE5Q01SdmQ4eDd4WjAzZVhFMFB3VUd5QjlYXzZ5MWFRYzdIQVRVM1JMZXNyQ05aTExrejM4cHdBSktKSlJOOWxkY0V4YkNRRDZZTzlDZUYzZHlUWXdhTFUxNXJSNXc?oc=5",
+      "publishedAt": "2026-12-13T08:00:00.000Z",
+      "snippet": "Weekly market commentary BlackRock",
+      "readingTags": {
+        "mungerModelIds": [
+          "fe-asymmetry"
+        ],
+        "mungerModelNames": [
           "风险收益不对称与反脆弱"
         ],
         "activeBookMatches": [
@@ -527,22 +565,24 @@
       }
     },
     {
-      "uid": "bd1d16ef455f4d0422bb",
-      "sourceId": "fred-blog",
-      "sourceName": "St. Louis Fed FRED Blog",
+      "uid": "6f5e8b8ade932d988f26",
+      "sourceId": "ecb-press",
+      "sourceName": "ECB 欧洲央行公告",
       "tier": "P3_MACRO_CENTRAL_BANKS",
-      "kind": "deep_research",
-      "deepReadCandidate": true,
-      "title": "FOMC Summary of Economic Projections, December 2026",
-      "url": "https://fred.stlouisfed.org/blog/2026/12/fomc-summary-of-economic-projections-december-2026",
-      "publishedAt": "2026-12-14T14:00:00.000Z",
+      "kind": "central_bank",
+      "deepReadCandidate": false,
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
       "snippet": "",
       "readingTags": {
         "mungerModelIds": [
-          "fe-credit-liquidity-cycle"
+          "fe-credit-liquidity-cycle",
+          "hg-geopolitics-regulation"
         ],
         "mungerModelNames": [
-          "信用与流动性周期"
+          "信用与流动性周期",
+          "地缘政治、监管与制度变迁"
         ],
         "activeBookMatches": [
           {
@@ -621,6 +661,61 @@
       }
     },
     {
+      "uid": "c29f80677af786e99269",
+      "sourceId": "bis-speeches",
+      "sourceName": "BIS 国际清算银行（主要央行行长讲话）",
+      "tier": "P3_MACRO_CENTRAL_BANKS",
+      "kind": "central_bank",
+      "deepReadCandidate": true,
+      "title": "Cross currents in the US economy and outlook for monetary policy",
+      "url": "https://www.bis.org/speeches/20261217-cross-currents-us-economy-and-outlook-monetary-policy",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "snippet": "Speech by Ms Michelle W Bowman, Vice Chair for Supervision of the Board of Governors of the Federal Reserve System, at Yale CEO Summit \"Balancing innovation with ideals and integrity: evolution and revolution with lessons from legacies\", hosted by the Chief Executive Leadership Institute, Yale School of Management, New York City, 16 December 2026.",
+      "readingTags": {
+        "mungerModelIds": [
+          "fe-credit-liquidity-cycle",
+          "fe-expectation-gap",
+          "fe-incentives"
+        ],
+        "mungerModelNames": [
+          "信用与流动性周期",
+          "二阶思维与预期差",
+          "激励机制与代理成本"
+        ],
+        "activeBookMatches": [
+          {
+            "bookId": "book-ang-asset-management-core7",
+            "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
+            "overlapModelIds": [
+              "fe-credit-liquidity-cycle",
+              "fe-incentives"
+            ],
+            "overlapModelNames": [
+              "信用与流动性周期",
+              "激励机制与代理成本"
+            ]
+          }
+        ],
+        "watchMatches": [
+          {
+            "hid": "ho-20261217-002",
+            "title": "Sprint 1 实战印证：信用/流动性周期 + 机构激励偏误与群体一致预期案例",
+            "overlapModelIds": [
+              "fe-credit-liquidity-cycle",
+              "fe-incentives"
+            ],
+            "overlapModelNames": [
+              "信用与流动性周期",
+              "激励机制与代理成本"
+            ]
+          }
+        ],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L2",
+        "recommendedMode": "pre_digested"
+      }
+    },
+    {
       "uid": "fe5406a9f63c16c4f892",
       "sourceId": "bis-speeches",
       "sourceName": "BIS 国际清算银行（主要央行行长讲话）",
@@ -667,57 +762,6 @@
             "overlapModelNames": [
               "信用与流动性周期",
               "激励机制与代理成本"
-            ]
-          }
-        ],
-        "gapModelIds": [
-          "sp-feedback-loops"
-        ],
-        "estimatedDifficulty": "L2",
-        "recommendedMode": "pre_digested"
-      }
-    },
-    {
-      "uid": "5c16eae01db99699bc46",
-      "sourceId": "bis-speeches",
-      "sourceName": "BIS 国际清算银行（主要央行行长讲话）",
-      "tier": "P3_MACRO_CENTRAL_BANKS",
-      "kind": "central_bank",
-      "deepReadCandidate": true,
-      "title": "Undiscovered country",
-      "url": "https://www.bis.org/speeches/20261217-undiscovered-country",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "snippet": "Remarks by Mr John C Williams, President and Chief Executive Officer of the Federal Reserve Bank of New York, at the GIC College of Central Bankers Symposium, New York City, 15 December 2026.",
-      "readingTags": {
-        "mungerModelIds": [
-          "fe-credit-liquidity-cycle",
-          "sp-feedback-loops"
-        ],
-        "mungerModelNames": [
-          "信用与流动性周期",
-          "正负反馈回路与时滞"
-        ],
-        "activeBookMatches": [
-          {
-            "bookId": "book-ang-asset-management-core7",
-            "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
-            "overlapModelIds": [
-              "fe-credit-liquidity-cycle"
-            ],
-            "overlapModelNames": [
-              "信用与流动性周期"
-            ]
-          }
-        ],
-        "watchMatches": [
-          {
-            "hid": "ho-20261217-002",
-            "title": "Sprint 1 实战印证：信用/流动性周期 + 机构激励偏误与群体一致预期案例",
-            "overlapModelIds": [
-              "fe-credit-liquidity-cycle"
-            ],
-            "overlapModelNames": [
-              "信用与流动性周期"
             ]
           }
         ],
@@ -898,5 +942,5 @@
       }
     }
   ],
-  "markdown": "**权威金融与科技投研早报｜2026/12/17周四**\n> 模式：结构化确定性直出（未配置 LLM_API_KEY，配置后解锁 AI 深度研判）\n\n**🔥 今日 3 条优先信号（按 P1 > P2 > P3 跨板块精选）**\n1. **[SEC 6-K] TSMC (TSM) 提交监管文件（报告期 2026-12-16）**（SEC EDGAR (TSM)｜模型：供给侧资本周期 / 地缘政治、监管与制度变迁） [原文](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm)\n2. **Indians are borrowing against their family gold**（The Economist (Finance & Economics)｜模型：二阶思维与预期差） [原文](https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold)\n3. **Inflation, households, and central banks around the world**（BIS 国际清算银行工作论文｜模型：信用与流动性周期 / 二阶思维与预期差） [原文](https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world)\n\n**P1｜科技与 AI 产业投研 · 头部财报**\n- **[SEC 6-K] TSMC (TSM) 提交监管文件（报告期 2026-12-16）**（SEC EDGAR (TSM) · 12/16 20:00 · 🏷️ 供给侧资本周期 / 地缘政治、监管与制度变迁） [原文](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm)\n   摘要：表单类型: 6-K; 申报日: 2026-12-16; 说明: 6-K\n- **[SEC 10-K] Broadcom (AVGO) 提交监管文件（报告期 2026-11-01）**（SEC EDGAR (AVGO) · 12/16 20:00 · 🏷️ 内在价值与自由现金流折现 / 地缘政治、监管与制度变迁） [原文](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm)\n   摘要：表单类型: 10-K; 申报日: 2026-12-16; 说明: 10-K\n- **[SEC 10-Q] Oracle (ORCL) 提交监管文件（报告期 2026-11-30）**（SEC EDGAR (ORCL) · 12/15 20:00 · 🏷️ 内在价值与自由现金流折现 / 地缘政治、监管与制度变迁） [原文](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm)\n   摘要：表单类型: 10-Q; 申报日: 2026-12-15; 说明: 10-Q\n- **[SEC 8-K] Oracle (ORCL) 提交监管文件（报告期 2026-12-14）**（SEC EDGAR (ORCL) · 12/14 20:00 · 🏷️ 地缘政治、监管与制度变迁） [原文](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm)\n   摘要：表单类型: 8-K; 申报日: 2026-12-14; 说明: 8-K\n- **Skydive, The Transition Period, Claude Widgets**（Stratechery · 12/16 19:00 · 🏷️ 技术革命与金融泡沫周期（佩雷斯框架） / 红皇后效应与军备竞赛） [原文](https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/)\n   摘要：Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategic...\n- **AI Computers**（Stratechery · 12/14 19:45 · 🏷️ 技术革命与金融泡沫周期（佩雷斯框架）） [原文](https://stratechery.com/2026/ai-computers/)\n   摘要：The last paradigm was one device and many apps; the new paradigm is one AI and many devices.\n- **Ridicule is a Feature**（Not Boring · 12/13 22:03 · 🏷️ 叙事谬误与事后诸葛亮） [原文](https://www.notboring.co/p/ridicule-is-a-feature)\n   摘要：Dario Amodei’s Horse, Intelligent Media by Perfect™, and Making Fun as a Free Market Mechanism\n\n**P2｜美港 A 股市场 · 顶级机构/投资人备忘录**\n- **Indians are borrowing against their family gold**（The Economist (Finance & Economics) · 12/17 17:35 · 🏷️ 二阶思维与预期差） [原文](https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold)\n   摘要：Literally\n- **Europe’s monetary plumbing**（Financial Times Markets · 12/17 14:30 · 🏷️ 正负反馈回路与时滞） [原文](https://www.ft.com/content/d7d65b4f-bce8-44ab-89ef-91538baa852c?syn-25a6b1a6=1)\n   摘要：Plus, the tightening US job market\n- **Reliance and Repsol join forces to drill Venezuelan oil**（Financial Times Markets · 12/17 14:26 · 🏷️ 二阶思维与预期差） [原文](https://www.ft.com/content/efbbbf96-8920-428d-8816-324e23da71a5?syn-25a6b1a6=1)\n   摘要：Indian-Spanish partnership comes as US pushes to revive production in South American country\n- **How the Grinch stole China’s consumer spending**（The Economist (Finance & Economics) · 12/16 23:57 · 🏷️ 地缘政治、监管与制度变迁） [原文](https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending)\n   摘要：A crackdown on fun is hurting the economy\n- **Circular financing in two charts**（Klement on Investing (CFA) · 12/16 15:00 · 🏷️ 二阶思维与预期差） [原文](https://klementoninvesting.substack.com/p/circular-financing-in-two-charts)\n   摘要：Today is the last serious chart of the year before I pack up my bags and enjoy the rest of December.\n- **2027 Investment Outlook - Oaktree Capital Management**（Oaktree / Bridgewater / BlackRock 公开备忘录 · 12/16 06:54 · 🏷️ 二阶思维与预期差 / 风险收益不对称与反脆弱） [原文](https://news.google.com/rss/articles/CBMiogFBVV95cUxONThqNGhBZzUtX2t6UmtJQXJwWktyei02a2JnS0tHR3FxMHlMYnVCZjFkR205UVVGMk1CUm9va0NVTktGMlRHMk9QeGZZN2Y4TC1JVEJNMGNSMG15WWxRQ1JWSVh2bkllNktXTkhxWS1hQzdjS2pzV253LU5qLWtyTXRqYzUtQnlpbmx6M3hYM21qWGxUYmNZYlNaSkwwck1vQnc?oc=5)\n   摘要：2027 Investment Outlook Oaktree Capital Management\n\n**P3｜宏观经济与全球央行政策**\n- **Inflation, households, and central banks around the world**（BIS 国际清算银行工作论文 · 12/15 08:00 · 🏷️ 信用与流动性周期 / 二阶思维与预期差） [原文](https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world)\n   摘要：Which facts about households’ inflation expectations are universal across countries and demographic ...\n- **FOMC Summary of Economic Projections, December 2026**（St. Louis Fed FRED Blog · 12/14 22:00 · 🏷️ 信用与流动性周期） [原文](https://fred.stlouisfed.org/blog/2026/12/fomc-summary-of-economic-projections-december-2026)\n- **Developments in Real Exports and Real Imports**（Bank of Japan 日本央行官方发布 · 12/17 15:00 · 🏷️ 信用与流动性周期） [原文](https://www.boj.or.jp/en/research/research_data/reri/index.htm)\n- **Financial stability in the age of AI**（BIS 国际清算银行（主要央行行长讲话） · 12/17 08:00 · 🏷️ 信用与流动性周期 / 激励机制与代理成本） [原文](https://www.bis.org/speeches/20261217-financial-stability-age-ai)\n   摘要：Remarks by Mr Tiff Macklem, Governor of the Bank of Canada, to the Greater Vancouver Board of Trade,...\n- **Undiscovered country**（BIS 国际清算银行（主要央行行长讲话） · 12/17 08:00 · 🏷️ 信用与流动性周期 / 正负反馈回路与时滞） [原文](https://www.bis.org/speeches/20261217-undiscovered-country)\n   摘要：Remarks by Mr John C Williams, President and Chief Executive Officer of the Federal Reserve Bank of ...\n\n**P4｜金融科技 · 量化 · 加密前沿（精选）**\n- **A few of the things we’re excited about at the frontier (2027)**（a16z Crypto · 12/16 22:55 · 🏷️ 幂律分布与肥尾风险） [原文](https://a16zfrontier.com/posts/article/big-ideas-2027/)\n   摘要：25 predictions from across the a16z Frontier team on how AI will prove and discover, how agents will...\n- **Timing Volatility with RSI – A Potential Crisis Hedge for Equities**（Quantpedia · 12/16 18:09 · 🏷️ 风险收益不对称与反脆弱 / 机会成本与资本配置） [原文](https://quantpedia.com/timing-volatility-with-rsi-a-potential-crisis-hedge-for-equities/)\n   摘要：This study investigates whether RSI-based signals on mid-term volatility can improve the performance...\n\n**🤖 AI Builders 前沿精选（同步自 follow-builders）**\n- **🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics**（AI Builders Podcast (Latent Space)） [原文](https://www.youtube.com/@LatentSpacePod)\n   摘要：One protein, seven hundred amino acids. That's the tweet. Like, you find the right seven hundred let...\n- **Sam Altman: We were promised flying cars, so we made 6.3 astra which can make you a mini flying car ...**（AI Builders X (Sam Altman)） [原文](https://x.com/sama/status/2133338112294302061)\n   摘要：[The mission of OpenAI is to ensure that AGI benefits all of ] We were promised flying cars, so we m...\n- **Claude: Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and...**（AI Builders X (Claude)） [原文](https://x.com/claudeai/status/2133249367868092649)\n   摘要：[Claude is an AI assistant built by @anthropicai to be safe, ] Claude for Outlook is now generally a...\n- **Boris Cherny: As models have gotten smarter, a new thing I have noticed is people on the team deferrin...**（AI Builders X (Boris Cherny)） [原文](https://x.com/bcherny/status/2133385146942529738)\n   摘要：[Claude @anthropicai] As models have gotten smarter, a new thing I have noticed is people on the tea...\n\n**📚 与 `book-coach` 联动｜今日建议精读 1 篇深度材料**\n- **Inflation, households, and central banks around the world**（来源：BIS 国际清算银行工作论文｜门槛：L3）\n- 映射芒格模型：信用与流动性周期 / 二阶思维与预期差 / 正负反馈回路与时滞（`fe-credit-liquidity-cycle`, `fe-expectation-gap`, `sp-feedback-loops`）\n- 建议模式：② 先吃透搭脚手架（pre_digested）｜WIP 空位 2/3（可入队）｜建议回电脑发给 book-coach 分诊并按需归档\n- 链接：[原文直达](https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world)\n\n**🧪 与 `book-coach` 联动｜在读书目 Level 3 实战考评素材**\n- 关联在读：**《资产管理：因子投资的系统方法》（7章核心主干切片）**（模型：风险收益不对称与反脆弱）\n  案例：**2027 Investment Outlook - Oaktree Capital Management**（Oaktree / Bridgewater / BlackRock 公开备忘录） [原文](https://news.google.com/rss/articles/CBMiogFBVV95cUxONThqNGhBZzUtX2t6UmtJQXJwWktyei02a2JnS0tHR3FxMHlMYnVCZjFkR205UVVGMk1CUm9va0NVTktGMlRHMk9QeGZZN2Y4TC1JVEJNMGNSMG15WWxRQ1JWSVh2bkllNktXTkhxWS1hQzdjS2pzV253LU5qLWtyTXRqYzUtQnlpbmx6M3hYM21qWGxUYmNZYlNaSkwwck1vQnc?oc=5)\n- 关联在读：**《资产管理：因子投资的系统方法》（7章核心主干切片）**（模型：信用与流动性周期）\n  案例：**FOMC Summary of Economic Projections, December 2026**（St. Louis Fed FRED Blog） [原文](https://fred.stlouisfed.org/blog/2026/12/fomc-summary-of-economic-projections-december-2026)\n\n**🧭 与 `reading-planner` 联动｜防杂乱体系脉搏**\n- 当前在读 WIP：**1/3**｜林迪配比：**经典 100% / 前沿 0%**｜今日到期 SM-2 复习卡：**0 张**\n- 本期重点观察（来自交接总线）：Sprint 1 实战印证：信用/流动性周期 + 机构激励偏误与群体一致预期案例\n- 优先补课盲区：护城河与单位经济模型 (fe-moat-unit-econ)；机会成本与资本配置 (fe-opportunity-cost)；逆向思维（Inversion） (pc-inversion)"
+  "markdown": "# 📊 投研早报 · 2026/12/18（周五）\n\n---\n\n## 🔥 今日 3 条必看信号\n\n**1️⃣ 亚马逊 CEO Jassy 深度访谈：AI 投资与「代理式商务」**\nStratechery 专访 Jassy，谈 AWS 建设逻辑、AI 为何是亚马逊史上最大机会、以及 agentic commerce 的确切含义。[原文](https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/)\n→ 影响：云资本开支节奏 + 电商流量入口重构的预期差｜模型：护城河与单位经济模型、激励机制与代理成本\n\n**2️⃣ 纳指尾盘反弹，资金回流 AI 股，英伟达领涨**\n经历数周高波动后，交易员年末重新加仓 AI 主线。[原文](https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1)\n→ 影响：AI 板块情绪与仓位再平衡，关注是否为年末流动性驱动的技术性反弹｜模型：二阶思维与预期差\n\n**3️⃣ 布伦特原油跌至四个月低点，但供给冲击风险或被低估**\nFT 质疑市场对油价的悲观定价是否过度。[原文](https://www.ft.com/content/9e4dd02c-427a-4efd-b92a-b1d263303ad2?syn-25a6b1a6=1)\n→ 影响：能源股与通胀预期的非对称赔率｜模型：供给侧资本周期\n\n---\n\n## P1｜科技与 AI 产业投研 · 头部财报\n\n- **Broadcom (AVGO) 10-K**（报告期 2026-11-01）：完整年报披露，关注 AI 定制芯片收入结构与 FCF 指引。[原文](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm)｜模型：DCF、地缘监管\n- **Oracle (ORCL) 10-Q**（报告期 2026-11-30）：季报披露，关注云基础设施订单与资本开支。[原文](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm)｜模型：DCF、地缘监管\n- **TSMC (TSM) 连续两日 6-K**（12-17 / 12-16）：临时公告，关注产能与地缘相关披露。[12-17原文](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm)｜[12-16原文](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm)｜模型：供给侧资本周期、地缘监管\n- **Stratechery：Skydive、过渡期与 Claude Widgets**——认为 Claude Widgets 战略意义大于 Skydive，且对苹果构成尴尬。[原文](https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/)｜模型：技术泡沫周期、红皇后效应\n- **Not Boring：Ridicule is a Feature**——论 Dario Amodei 的「马」、智能媒体与「把嘲讽当自由市场机制」。[原文](https://www.notboring.co/p/ridicule-is-a-feature)｜模型：叙事谬误\n\n---\n\n## P2｜美港 A 股市场 · 顶级机构备忘录\n\n- **Oaktree《2027 Investment Outlook》**：年度展望，关注周期定位与风险收益不对称判断。[原文](https://news.google.com/rss/articles/CBMiogFBVV95cUxONThqNGhBZzUtX2t6UmtJQXJwWktyei02a2JnS0tHR3FxMHlMYnVCZjFkR205UVVGMk1CUm9va0NVTktGMlRHMk9QeGZZN2Y4TC1JVEJNMGNSMG15WWxRQ1JWSVh2bkllNktXTkhxWS1hQzdjS2pzV253LU5qLWtyTXRqYzUtQnlpbmx6M3hYM21qWGxUYmNZYlNaSkwwck1vQnc?oc=5)｜模型：预期差、反脆弱\n- **BlackRock 周度市场评论**：机构视角的仓位与风控含义。[原文](https://news.google.com/rss/articles/CBMiogFBVV95cUxORkJPa3I0ekJyVEI0RFJhY210TmplVHJZQ0xJNy1qenNkc0lMMHk0TmZwdDV1TEVZNmJoV3dfVlNTT3UyZHE5Q01SdmQ4eDd4WjAzZVhFMFB3VUd5QjlYXzZ5MWFRYzdIQVRVM1JMZXNyQ05aTExrejM4cHdBSktKSlJOOWxkY0V4YkNRRDZZTzlDZUYzZHlUWXdhTFUxNXJSNXc?oc=5)｜模型：反脆弱\n- **Economist：AI 将重划企业边界**——但具体如何？[原文](https://www.economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies)｜模型：预期差\n- **Economist：印度人以家庭黄金抵押借贷**——字面意义上的「黄金抵押」。[原文](https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold)｜模型：预期差\n\n---\n\n## P3｜宏观经济与全球央行政策\n\n- **ECB：Lagarde & Vujčić 货币政策声明**（12-17）。[原文](https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html)｜模型：信用流动性周期、地缘监管\n- **BoJ：实际进出口动态**（12-17）。[原文](https://www.boj.or.jp/en/research/research_data/reri/index.htm)｜模型：信用流动性周期\n- **BIS：美联储 Bowman 讲话《美国经济的交叉暗流与货币政策展望》**（耶鲁 CEO 峰会，12-16）。[原文](https://www.bis.org/speeches/20261217-cross-currents-us-economy-and-outlook-monetary-policy)｜模型：信用流动性周期、预期差、激励机制\n- **BIS：加拿大央行 Macklem《AI 时代的金融稳定》**（12-15）。[原文](https://www.bis.org/speeches/20261217-financial-stability-age-ai)｜模型：信用流动性周期、激励机制、反馈回路\n- **BIS 工作论文 1407：通胀、家庭与全球央行**——32 国 3.2 万受访者，通胀感知与预期存在显著异质性（年长/男性/经济素养高者报告更低，失业与急躁者更高）。[原文](https://www.bis.org/publications/working-paper-1407-inflation-households-and-central-banks-around-world)｜模型：信用流动性周期、预期差、反馈回路\n\n---\n\n## P4｜金融科技 · 量化 · 加密前沿\n\n- **Quantpedia：用 RSI 择时波动率——股票组合的潜在危机对冲**——以 VIXM 为代理，测试 RSI 阈值与回看期，构建单日做多波动率策略并叠加股票组合。[原文](https://quantpedia.com/timing-volatility-with-rsi-a-potential-crisis-hedge-for-equities/)｜模型：反脆弱、机会成本、肥尾\n- **a16z Crypto：2027 前沿 25 条预测**——AI 如何验证与发现、agent 间协作、对企业与市场的含义。[原文](https://a16zfrontier.com/posts/article/big-ideas-2027/)｜模型：幂律与肥尾\n\n---\n\n## 🤖 AI Builders 前沿精选\n\n- **Latent Space：为生物学造 GPU**——Dyno Therapeutics 的 Veres & Sinai 谈蛋白质设计（700 个氨基酸的「七个词」）。[原文](https://www.youtube.com/@LatentSpacePod)\n- **Claude for Outlook 正式 GA**，加入 Excel/PowerPoint/Word 全家桶，Word 新增 redlining、PowerPoint 更快建 deck。[原文](https://x.com/claudeai/status/2133249367868092649)\n- **Boris Cherny 观察**：模型变强后，团队开始把工作「推迟给未来更强的模型」。[原文](https://x.com/bcherny/status/2133385146942529738)\n\n---\n\n## 📚 与 `book-coach` 联动｜今日精读 1 篇 & L3 考评素材\n\n**今日送入 book-coach 的深度材料：**\n《An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce》（Stratechery）\n- 对应芒格模型：护城河与单位经济模型（缺口模型）+ 激励机制与代理成本（与在读书目重叠）\n- 估算门槛：**L2**｜建议模式：**① 原文直读（raw_immersion）**\n- 原文：[链接](https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/)\n- 分诊提示：**WIP 空位 2/3（可入队）**，建议回电脑发给 book-coach 分诊并按需归档。\n\n**今日 L3 考评素材（检验在读《资产管理：因子投资的系统方法》）：**\n用「风险收益不对称与反脆弱」模型，3~5 句推演 **Oaktree《2027 Investment Outlook》** 的真实定价与风控含义。[原文](https://news.google.com/rss/articles/CBMiogFBVV95cUxONThqNGhBZzUtX2t6UmtJQXJwWktyei02a2JnS0tHR3FxMHlMYnVCZjFkR205UVVGMk1CUm9va0NVTktGMlRHMk9QeGZZN2Y4TC1JVEJNMGNSMG15WWxRQ1JWSVh2bkllNktXTkhxWS1hQzdjS2pzV253LU5qLWtyTXRqYzUtQnlpbmx6M3hYM21qWGxUYmNZYlNaSkwwck1vQnc?oc=5)\n（备选：BlackRock 周度评论，同一模型、同一考评提示。）\n\n---\n\n## 🧭 与 `reading-planner` 联动｜体系脉搏\n\n- 当前在读 WIP：**1/3**（《资产管理：因子投资的系统方法》7 章核心主干切片）\n- 林迪配比：**经典 100% / 前沿 0%**——前沿缺口明显，今日 Stratechery 访谈正好补位\n- 今日到期 SM-2 复习卡：**0 张**\n- 活跃主题观察：Sprint 1 实战印证（信用/流动性周期 + 机构激励偏误与群体一致预期）\n- 待补缺口模型：护城河与单位经济模型、机会成本与资本配置、逆向思维\n\n---\n\n*全文约 1,600 字｜所有条目均附 JSON 原始链接，未做任何数据补充或改写。*"
 }
