@@ -1,25 +1,25 @@
 {
   "status": "ok",
-  "dateBeijing": "2026-12-21",
-  "generatedAt": "2026-12-21T02:02:54.904Z",
+  "dateBeijing": "2026-12-22",
+  "generatedAt": "2026-12-22T01:48:35.676Z",
   "dryRun": false,
   "includeAiBuilders": true,
   "summaryMode": "llm",
   "summaryReason": null,
   "fetchStats": {
-    "totalCollectedBeforeQuota": 11,
-    "totalSelected": 15,
+    "totalCollectedBeforeQuota": 17,
+    "totalSelected": 18,
     "perTier": {
-      "P1_TECH_AI_EARNINGS": 3,
-      "P2_MARKETS_MEMOS": 5,
+      "P1_TECH_AI_EARNINGS": 4,
+      "P2_MARKETS_MEMOS": 6,
       "P3_MACRO_CENTRAL_BANKS": 3,
-      "P4_FINTECH_QUANT_CRYPTO": 0,
+      "P4_FINTECH_QUANT_CRYPTO": 1,
       "AI_BUILDERS_FRONTIER": 4
     },
-    "errorCount": 2
+    "errorCount": 1
   },
   "inputGate": {
-    "passedCount": 15,
+    "passedCount": 18,
     "rejectedCount": 0
   },
   "outputGate": {
@@ -27,40 +27,43 @@
     "violations": [],
     "warnings": [],
     "metrics": {
-      "charLength": 4714,
-      "citedUrlCount": 15,
+      "charLength": 4104,
+      "citedUrlCount": 18,
       "hallucinatedUrlCount": 0
     }
   },
   "errors": [
-    "Klement on Investing (CFA): Klement on Investing (CFA) HTTP 403",
     "St. Louis Fed FRED Blog: The operation was aborted due to timeout"
   ],
   "readingBridge": {
     "deepReadRecommendation": {
-      "uid": "49e3272bd05f3eac0dab",
-      "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
-      "sourceName": "Financial Times Markets",
-      "url": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
+      "uid": "e68b47957a745c9e7728",
+      "title": "How private credit toughed out its annus horribilis",
+      "sourceName": "The Economist (Finance & Economics)",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
       "tier": "P2_MARKETS_MEMOS",
       "estimatedDifficulty": "L2",
-      "recommendedMode": "raw_immersion",
-      "recommendedModeLabel": "① 原文直读（raw_immersion）",
+      "recommendedMode": "pre_digested",
+      "recommendedModeLabel": "② 先吃透搭脚手架（pre_digested）",
       "mungerModelIds": [
-        "fe-credit-liquidity-cycle"
+        "fe-credit-liquidity-cycle",
+        "fe-incentives"
       ],
       "mungerModelNames": [
-        "信用与流动性周期"
+        "信用与流动性周期",
+        "激励机制与代理成本"
       ],
       "activeBookMatches": [
         {
           "bookId": "book-ang-asset-management-core7",
           "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
           "overlapModelIds": [
-            "fe-credit-liquidity-cycle"
+            "fe-credit-liquidity-cycle",
+            "fe-incentives"
           ],
           "overlapModelNames": [
-            "信用与流动性周期"
+            "信用与流动性周期",
+            "激励机制与代理成本"
           ]
         }
       ],
@@ -69,25 +72,25 @@
     },
     "examTransferCases": [
       {
-        "uid": "3e5e61c93c891a97d4a2",
-        "title": "Which economy did best in 2026?",
-        "sourceName": "The Economist (Finance & Economics)",
-        "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+        "uid": "cbc8d2e3072ce117b6a7",
+        "title": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
+        "sourceName": "Financial Times Markets",
+        "url": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
         "targetBookId": "book-ang-asset-management-core7",
         "targetBookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
         "overlapModelIds": [
-          "fe-credit-liquidity-cycle"
+          "fe-asymmetry"
         ],
         "overlapModelNames": [
-          "信用与流动性周期"
+          "风险收益不对称与反脆弱"
         ],
-        "examPromptHint": "用你在读的 《资产管理：因子投资的系统方法》（7章核心主干切片） 中的「信用与流动性周期」模型，3~5 句推演「Which economy did best in 2026?」的真实定价与风控含义。"
+        "examPromptHint": "用你在读的 《资产管理：因子投资的系统方法》（7章核心主干切片） 中的「风险收益不对称与反脆弱」模型，3~5 句推演「Anglo American shuts Chilean copper mine as pollution crisis deepens」的真实定价与风控含义。"
       },
       {
-        "uid": "13624a28b8f7f1b3b5f0",
-        "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
-        "sourceName": "Bank of Japan 日本央行官方发布",
-        "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+        "uid": "3e3805ab0f7eff0b1728",
+        "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+        "sourceName": "ECB 欧洲央行公告",
+        "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
         "targetBookId": "book-ang-asset-management-core7",
         "targetBookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
         "overlapModelIds": [
@@ -96,7 +99,7 @@
         "overlapModelNames": [
           "信用与流动性周期"
         ],
-        "examPromptHint": "用你在读的 《资产管理：因子投资的系统方法》（7章核心主干切片） 中的「信用与流动性周期」模型，3~5 句推演「(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality」的真实定价与风控含义。"
+        "examPromptHint": "用你在读的 《资产管理：因子投资的系统方法》（7章核心主干切片） 中的「信用与流动性周期」模型，3~5 句推演「ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers」的真实定价与风控含义。"
       }
     ],
     "plannerPulse": {
@@ -123,41 +126,43 @@
   },
   "items": [
     {
-      "uid": "984b80ba632e54fb1744",
-      "sourceId": "cnbc-tech",
-      "sourceName": "CNBC Tech",
+      "uid": "cc56035c336636bb5986",
+      "sourceId": "stratechery",
+      "sourceName": "Stratechery",
       "tier": "P1_TECH_AI_EARNINGS",
-      "kind": "wire",
-      "deepReadCandidate": false,
-      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "publishedAt": "2026-12-21T01:35:58.000Z",
-      "snippet": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+      "kind": "deep_research",
+      "deepReadCandidate": true,
+      "title": "The 2026 Stratechery Year in Review",
+      "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "snippet": "The most popular and most important posts on Stratechery in 2026.",
       "readingTags": {
         "mungerModelIds": [
-          "be-red-queen"
+          "fe-moat-unit-econ"
         ],
         "mungerModelNames": [
-          "红皇后效应与军备竞赛"
+          "护城河与单位经济模型"
         ],
         "activeBookMatches": [],
         "watchMatches": [],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L1",
-        "recommendedMode": "pre_digested"
+        "gapModelIds": [
+          "fe-moat-unit-econ"
+        ],
+        "estimatedDifficulty": "L2",
+        "recommendedMode": "raw_immersion"
       }
     },
     {
-      "uid": "26e6df0c9b9abe8b128e",
+      "uid": "e4828feca141e5d3ad0c",
       "sourceId": "cnbc-tech",
       "sourceName": "CNBC Tech",
       "tier": "P1_TECH_AI_EARNINGS",
       "kind": "wire",
       "deepReadCandidate": false,
-      "title": "SpaceX aborts Starship test flight due to fuel leak",
-      "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-      "publishedAt": "2026-12-20T22:39:30.000Z",
-      "snippet": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "publishedAt": "2026-12-22T00:32:05.000Z",
+      "snippet": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
       "readingTags": {
         "mungerModelIds": [
           "fe-moat-unit-econ"
@@ -175,368 +180,142 @@
       }
     },
     {
-      "uid": "b5990ec3fadd38819dcc",
+      "uid": "c1e52f8a95e764abac1b",
       "sourceId": "cnbc-tech",
       "sourceName": "CNBC Tech",
       "tier": "P1_TECH_AI_EARNINGS",
       "kind": "wire",
       "deepReadCandidate": false,
-      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-      "publishedAt": "2026-12-20T20:06:14.000Z",
-      "snippet": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "title": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
+      "url": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html",
+      "publishedAt": "2026-12-22T00:12:34.000Z",
+      "snippet": "CNBC’s Jim Cramer said Cisco Systems and Arista Networks are compelling cybersecurity plays.",
       "readingTags": {
         "mungerModelIds": [
-          "fe-capital-cycle",
-          "hg-geopolitics-regulation"
+          "fe-moat-unit-econ"
         ],
         "mungerModelNames": [
-          "供给侧资本周期",
-          "地缘政治、监管与制度变迁"
+          "护城河与单位经济模型"
         ],
         "activeBookMatches": [],
         "watchMatches": [],
-        "gapModelIds": [],
+        "gapModelIds": [
+          "fe-moat-unit-econ"
+        ],
         "estimatedDifficulty": "L1",
         "recommendedMode": "pre_digested"
       }
     },
     {
-      "uid": "3e5e61c93c891a97d4a2",
+      "uid": "41ea51674c4bdcfdbd08",
+      "sourceId": "cnbc-tech",
+      "sourceName": "CNBC Tech",
+      "tier": "P1_TECH_AI_EARNINGS",
+      "kind": "wire",
+      "deepReadCandidate": false,
+      "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+      "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+      "publishedAt": "2026-12-21T23:25:01.000Z",
+      "snippet": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
+      "readingTags": {
+        "mungerModelIds": [
+          "fe-moat-unit-econ"
+        ],
+        "mungerModelNames": [
+          "护城河与单位经济模型"
+        ],
+        "activeBookMatches": [],
+        "watchMatches": [],
+        "gapModelIds": [
+          "fe-moat-unit-econ"
+        ],
+        "estimatedDifficulty": "L1",
+        "recommendedMode": "pre_digested"
+      }
+    },
+    {
+      "uid": "c16c6bf24bf89350e615",
+      "sourceId": "ft-markets",
+      "sourceName": "Financial Times Markets",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "deep_research",
+      "deepReadCandidate": true,
+      "title": "China is strengthening the plumbing for global use of the renminbi",
+      "url": "https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d",
+      "publishedAt": "2026-12-22T00:01:02.000Z",
+      "snippet": "London is playing a key role in the development of offshore hubs for the currency",
+      "readingTags": {
+        "mungerModelIds": [
+          "sp-feedback-loops",
+          "hg-geopolitics-regulation"
+        ],
+        "mungerModelNames": [
+          "正负反馈回路与时滞",
+          "地缘政治、监管与制度变迁"
+        ],
+        "activeBookMatches": [],
+        "watchMatches": [],
+        "gapModelIds": [
+          "sp-feedback-loops"
+        ],
+        "estimatedDifficulty": "L2",
+        "recommendedMode": "raw_immersion"
+      }
+    },
+    {
+      "uid": "cbc8d2e3072ce117b6a7",
+      "sourceId": "ft-markets",
+      "sourceName": "Financial Times Markets",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "deep_research",
+      "deepReadCandidate": true,
+      "title": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
+      "url": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
+      "publishedAt": "2026-12-21T19:28:28.000Z",
+      "snippet": "Ten-day suspension at the Los Bronces facility comes after intervention by environmental regulator",
+      "readingTags": {
+        "mungerModelIds": [
+          "fe-asymmetry"
+        ],
+        "mungerModelNames": [
+          "风险收益不对称与反脆弱"
+        ],
+        "activeBookMatches": [
+          {
+            "bookId": "book-ang-asset-management-core7",
+            "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
+            "overlapModelIds": [
+              "fe-asymmetry"
+            ],
+            "overlapModelNames": [
+              "风险收益不对称与反脆弱"
+            ]
+          }
+        ],
+        "watchMatches": [],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L2",
+        "recommendedMode": "raw_immersion"
+      }
+    },
+    {
+      "uid": "e68b47957a745c9e7728",
       "sourceId": "economist-finance",
       "sourceName": "The Economist (Finance & Economics)",
       "tier": "P2_MARKETS_MEMOS",
       "kind": "deep_research",
       "deepReadCandidate": true,
-      "title": "Which economy did best in 2026?",
-      "url": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
-      "publishedAt": "2026-12-20T15:56:00.000Z",
-      "snippet": "Our coveted gong considers GDP, stock-market returns, inflation and jobs",
-      "readingTags": {
-        "mungerModelIds": [
-          "fe-credit-liquidity-cycle"
-        ],
-        "mungerModelNames": [
-          "信用与流动性周期"
-        ],
-        "activeBookMatches": [
-          {
-            "bookId": "book-ang-asset-management-core7",
-            "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
-            "overlapModelIds": [
-              "fe-credit-liquidity-cycle"
-            ],
-            "overlapModelNames": [
-              "信用与流动性周期"
-            ]
-          }
-        ],
-        "watchMatches": [
-          {
-            "hid": "ho-20261217-002",
-            "title": "Sprint 1 实战印证：信用/流动性周期 + 机构激励偏误与群体一致预期案例",
-            "overlapModelIds": [
-              "fe-credit-liquidity-cycle"
-            ],
-            "overlapModelNames": [
-              "信用与流动性周期"
-            ]
-          }
-        ],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L2",
-        "recommendedMode": "pre_digested"
-      }
-    },
-    {
-      "uid": "0241cee0d44bc3a585c5",
-      "sourceId": "ft-markets",
-      "sourceName": "Financial Times Markets",
-      "tier": "P2_MARKETS_MEMOS",
-      "kind": "deep_research",
-      "deepReadCandidate": true,
-      "title": "Is the tech sell-off over?",
-      "url": "https://www.ft.com/content/3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07?syn-25a6b1a6=1",
-      "publishedAt": "2026-12-20T12:00:01.000Z",
-      "snippet": "Market Questions is the FT’s guide to the week ahead",
-      "readingTags": {
-        "mungerModelIds": [
-          "fe-expectation-gap"
-        ],
-        "mungerModelNames": [
-          "二阶思维与预期差"
-        ],
-        "activeBookMatches": [],
-        "watchMatches": [],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L2",
-        "recommendedMode": "raw_immersion"
-      }
-    },
-    {
-      "uid": "49e3272bd05f3eac0dab",
-      "sourceId": "ft-markets",
-      "sourceName": "Financial Times Markets",
-      "tier": "P2_MARKETS_MEMOS",
-      "kind": "deep_research",
-      "deepReadCandidate": true,
-      "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
-      "url": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
-      "publishedAt": "2026-12-19T05:00:41.000Z",
-      "snippet": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached",
-      "readingTags": {
-        "mungerModelIds": [
-          "fe-credit-liquidity-cycle"
-        ],
-        "mungerModelNames": [
-          "信用与流动性周期"
-        ],
-        "activeBookMatches": [
-          {
-            "bookId": "book-ang-asset-management-core7",
-            "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
-            "overlapModelIds": [
-              "fe-credit-liquidity-cycle"
-            ],
-            "overlapModelNames": [
-              "信用与流动性周期"
-            ]
-          }
-        ],
-        "watchMatches": [
-          {
-            "hid": "ho-20261217-002",
-            "title": "Sprint 1 实战印证：信用/流动性周期 + 机构激励偏误与群体一致预期案例",
-            "overlapModelIds": [
-              "fe-credit-liquidity-cycle"
-            ],
-            "overlapModelNames": [
-              "信用与流动性周期"
-            ]
-          }
-        ],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L2",
-        "recommendedMode": "raw_immersion"
-      }
-    },
-    {
-      "uid": "ea80836a11f9318c99a4",
-      "sourceId": "reuters-markets-gnews",
-      "sourceName": "Reuters Markets & Earnings",
-      "tier": "P2_MARKETS_MEMOS",
-      "kind": "wire",
-      "deepReadCandidate": false,
-      "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-      "publishedAt": "2026-12-21T01:55:30.000Z",
-      "snippet": "US Senate passes export-control legislation amid Nvidia concerns Reuters",
-      "readingTags": {
-        "mungerModelIds": [
-          "fe-valuation-dcf"
-        ],
-        "mungerModelNames": [
-          "内在价值与自由现金流折现"
-        ],
-        "activeBookMatches": [],
-        "watchMatches": [],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L1",
-        "recommendedMode": "pre_digested"
-      }
-    },
-    {
-      "uid": "b137a6474b151bf711f1",
-      "sourceId": "reuters-markets-gnews",
-      "sourceName": "Reuters Markets & Earnings",
-      "tier": "P2_MARKETS_MEMOS",
-      "kind": "wire",
-      "deepReadCandidate": false,
-      "title": "Families prepare for worst as India coal mine rescue enters final phase - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5",
-      "publishedAt": "2026-12-21T01:11:13.000Z",
-      "snippet": "Families prepare for worst as India coal mine rescue enters final phase Reuters",
-      "readingTags": {
-        "mungerModelIds": [
-          "fe-valuation-dcf"
-        ],
-        "mungerModelNames": [
-          "内在价值与自由现金流折现"
-        ],
-        "activeBookMatches": [],
-        "watchMatches": [],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L1",
-        "recommendedMode": "pre_digested"
-      }
-    },
-    {
-      "uid": "13624a28b8f7f1b3b5f0",
-      "sourceId": "boj-whatsnew",
-      "sourceName": "Bank of Japan 日本央行官方发布",
-      "tier": "P3_MACRO_CENTRAL_BANKS",
-      "kind": "central_bank",
-      "deepReadCandidate": false,
-      "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
-      "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
-      "publishedAt": "2026-12-21T02:00:00.000Z",
-      "snippet": "",
+      "title": "How private credit toughed out its annus horribilis",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
+      "publishedAt": "2026-12-21T13:45:56.000Z",
+      "snippet": "Rising defaults threaten a sequel",
       "readingTags": {
         "mungerModelIds": [
           "fe-credit-liquidity-cycle",
-          "fe-capital-cycle"
-        ],
-        "mungerModelNames": [
-          "信用与流动性周期",
-          "供给侧资本周期"
-        ],
-        "activeBookMatches": [
-          {
-            "bookId": "book-ang-asset-management-core7",
-            "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
-            "overlapModelIds": [
-              "fe-credit-liquidity-cycle"
-            ],
-            "overlapModelNames": [
-              "信用与流动性周期"
-            ]
-          }
-        ],
-        "watchMatches": [
-          {
-            "hid": "ho-20261217-002",
-            "title": "Sprint 1 实战印证：信用/流动性周期 + 机构激励偏误与群体一致预期案例",
-            "overlapModelIds": [
-              "fe-credit-liquidity-cycle"
-            ],
-            "overlapModelNames": [
-              "信用与流动性周期"
-            ]
-          }
-        ],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L2",
-        "recommendedMode": "pre_digested"
-      }
-    },
-    {
-      "uid": "db3a97f85ded3dd214b5",
-      "sourceId": "cn-macro-gnews",
-      "sourceName": "中国宏观与监管动态（央行/统计局/证监会/财政部）",
-      "tier": "P3_MACRO_CENTRAL_BANKS",
-      "kind": "macro_cn",
-      "deepReadCandidate": false,
-      "title": "【数币周报】央行报告显示数币使用量快速增长，“数字人民币身份” 正式上线！ - 移动支付网",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkdTFNNHdIOVdGeC1lTXFCa095cTMxdDRjZExKT3ptMjA4cnZTTFdBVjB2NHJETGhKVDBfVm0zMlVnZjBmYjRUTHdxQVVJbGdTcW9wSjhSZThESmhRNndqbUt3Yw?oc=5",
-      "publishedAt": "2026-12-21T01:51:34.000Z",
-      "snippet": "【数币周报】央行报告显示数币使用量快速增长，“数字人民币身份” 正式上线！ 移动支付网",
-      "readingTags": {
-        "mungerModelIds": [
-          "fe-credit-liquidity-cycle",
-          "hg-geopolitics-regulation"
-        ],
-        "mungerModelNames": [
-          "信用与流动性周期",
-          "地缘政治、监管与制度变迁"
-        ],
-        "activeBookMatches": [
-          {
-            "bookId": "book-ang-asset-management-core7",
-            "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
-            "overlapModelIds": [
-              "fe-credit-liquidity-cycle"
-            ],
-            "overlapModelNames": [
-              "信用与流动性周期"
-            ]
-          }
-        ],
-        "watchMatches": [
-          {
-            "hid": "ho-20261217-002",
-            "title": "Sprint 1 实战印证：信用/流动性周期 + 机构激励偏误与群体一致预期案例",
-            "overlapModelIds": [
-              "fe-credit-liquidity-cycle"
-            ],
-            "overlapModelNames": [
-              "信用与流动性周期"
-            ]
-          }
-        ],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L1",
-        "recommendedMode": "pre_digested"
-      }
-    },
-    {
-      "uid": "91b40b311975c0b7465b",
-      "sourceId": "cn-macro-gnews",
-      "sourceName": "中国宏观与监管动态（央行/统计局/证监会/财政部）",
-      "tier": "P3_MACRO_CENTRAL_BANKS",
-      "kind": "macro_cn",
-      "deepReadCandidate": false,
-      "title": "人行维持12月份1年及5年期LPR｜即时新闻｜产经｜on.cc东网 - on.cc東網",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOczY3dWlkcW9jZllONl8wSy1nai1vQjJoRUgyVW53aXFWMktJNjJCd3dsNkNEalpsTmZHQ2dzemRZN0ZJaTdkNlA0Mkw3RmlzaWJNSUZyOFRVU3RKa0pvdE95eDgzWk9OUXhXT1BvaTE0TmlEaGY2SDlTRlRSdFU1M09XZlVheGlJUnFNekNRQ2ZoQlU?oc=5",
-      "publishedAt": "2026-12-21T01:51:28.000Z",
-      "snippet": "人行维持12月份1年及5年期LPR｜即时新闻｜产经｜on.cc东网 on.cc東網",
-      "readingTags": {
-        "mungerModelIds": [
-          "fe-credit-liquidity-cycle",
-          "hg-geopolitics-regulation"
-        ],
-        "mungerModelNames": [
-          "信用与流动性周期",
-          "地缘政治、监管与制度变迁"
-        ],
-        "activeBookMatches": [
-          {
-            "bookId": "book-ang-asset-management-core7",
-            "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
-            "overlapModelIds": [
-              "fe-credit-liquidity-cycle"
-            ],
-            "overlapModelNames": [
-              "信用与流动性周期"
-            ]
-          }
-        ],
-        "watchMatches": [
-          {
-            "hid": "ho-20261217-002",
-            "title": "Sprint 1 实战印证：信用/流动性周期 + 机构激励偏误与群体一致预期案例",
-            "overlapModelIds": [
-              "fe-credit-liquidity-cycle"
-            ],
-            "overlapModelNames": [
-              "信用与流动性周期"
-            ]
-          }
-        ],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L1",
-        "recommendedMode": "pre_digested"
-      }
-    },
-    {
-      "uid": "86aa3d5f1bb40e035b63",
-      "sourceId": "follow-builders-podcast",
-      "sourceName": "AI Builders Podcast (Unsupervised Learning)",
-      "tier": "AI_BUILDERS_FRONTIER",
-      "kind": "podcast",
-      "deepReadCandidate": true,
-      "title": "Ep 100: The State of Compute With Sail CEO Neil Movva",
-      "url": "https://www.youtube.com/@RedpointAI",
-      "publishedAt": "2026-12-17T13:55:47.000Z",
-      "snippet": "Speaker 1 | 00:00 - 00:25 This is where you had to credit NVIDIA's role in the ecosystem. NVIDIA knows that economies of scale that go to cloud compute would generally favor the hyperscalers and their associates as an anthropic of an AI, just sucking up all th",
-      "readingTags": {
-        "mungerModelIds": [
-          "fe-credit-liquidity-cycle",
-          "fe-moat-unit-econ",
           "fe-incentives"
         ],
         "mungerModelNames": [
           "信用与流动性周期",
-          "护城河与单位经济模型",
           "激励机制与代理成本"
         ],
         "activeBookMatches": [
@@ -567,88 +346,390 @@
             ]
           }
         ],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L2",
+        "recommendedMode": "pre_digested"
+      }
+    },
+    {
+      "uid": "60f2c99c0b876fec0e76",
+      "sourceId": "hkex-news",
+      "sourceName": "HKEX 港交所官方公告",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "official_exchange",
+      "deepReadCandidate": false,
+      "title": "香港交易所2026年回顧",
+      "url": "https://www.hkex.com.hk/News/News-Release/2026/261221news?sc_lang=zh-HK",
+      "publishedAt": "2026-12-21T08:11:00.000Z",
+      "snippet": "香港交易所2026年回顧",
+      "readingTags": {
+        "mungerModelIds": [
+          "hg-geopolitics-regulation"
+        ],
+        "mungerModelNames": [
+          "地缘政治、监管与制度变迁"
+        ],
+        "activeBookMatches": [],
+        "watchMatches": [],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L1",
+        "recommendedMode": "pre_digested"
+      }
+    },
+    {
+      "uid": "6dd2c3477ef49250dc41",
+      "sourceId": "odd-lots-podcast",
+      "sourceName": "Bloomberg Odd Lots",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "podcast",
+      "deepReadCandidate": true,
+      "title": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
+      "url": "https://omny.fm/shows/odd-lots/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction",
+      "publishedAt": "2026-12-21T09:00:00.000Z",
+      "snippet": "We've been wanting to speak with Adam Tooze about The Wages of Destruction — which celebrated its 20th anniversary earlier this year — for a long time. Across the world, across disciplines, so many people have made this book a key part of their thinking, even their personalities. In this conversation — recorded at our NYC live show at City Winery — Tooze explains to us how he w",
+      "readingTags": {
+        "mungerModelIds": [
+          "fe-expectation-gap"
+        ],
+        "mungerModelNames": [
+          "二阶思维与预期差"
+        ],
+        "activeBookMatches": [],
+        "watchMatches": [],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L1",
+        "recommendedMode": "pre_digested"
+      }
+    },
+    {
+      "uid": "2f0d68862db94db5103e",
+      "sourceId": "cnbc-finance",
+      "sourceName": "CNBC Finance",
+      "tier": "P2_MARKETS_MEMOS",
+      "kind": "wire",
+      "deepReadCandidate": false,
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "publishedAt": "2026-12-22T01:14:14.000Z",
+      "snippet": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+      "readingTags": {
+        "mungerModelIds": [
+          "fe-expectation-gap"
+        ],
+        "mungerModelNames": [
+          "二阶思维与预期差"
+        ],
+        "activeBookMatches": [],
+        "watchMatches": [],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L1",
+        "recommendedMode": "pre_digested"
+      }
+    },
+    {
+      "uid": "3e3805ab0f7eff0b1728",
+      "sourceId": "ecb-press",
+      "sourceName": "ECB 欧洲央行公告",
+      "tier": "P3_MACRO_CENTRAL_BANKS",
+      "kind": "central_bank",
+      "deepReadCandidate": false,
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "snippet": "",
+      "readingTags": {
+        "mungerModelIds": [
+          "fe-credit-liquidity-cycle",
+          "hg-geopolitics-regulation"
+        ],
+        "mungerModelNames": [
+          "信用与流动性周期",
+          "地缘政治、监管与制度变迁"
+        ],
+        "activeBookMatches": [
+          {
+            "bookId": "book-ang-asset-management-core7",
+            "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
+            "overlapModelIds": [
+              "fe-credit-liquidity-cycle"
+            ],
+            "overlapModelNames": [
+              "信用与流动性周期"
+            ]
+          }
+        ],
+        "watchMatches": [
+          {
+            "hid": "ho-20261217-002",
+            "title": "Sprint 1 实战印证：信用/流动性周期 + 机构激励偏误与群体一致预期案例",
+            "overlapModelIds": [
+              "fe-credit-liquidity-cycle"
+            ],
+            "overlapModelNames": [
+              "信用与流动性周期"
+            ]
+          }
+        ],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L2",
+        "recommendedMode": "pre_digested"
+      }
+    },
+    {
+      "uid": "3a979368b80d42456fac",
+      "sourceId": "cn-macro-gnews",
+      "sourceName": "中国宏观与监管动态（央行/统计局/证监会/财政部）",
+      "tier": "P3_MACRO_CENTRAL_BANKS",
+      "kind": "macro_cn",
+      "deepReadCandidate": false,
+      "title": "12月22日央行开展2470亿元隔夜逆回购操作 - 搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3RmN3E4SUNSU3ZtWE43TVBSaW40Q0lFZXJnUXVuTXhrWExPeVR4Z0k0bHNEWnRZZklrTFl3bVg1NE9leGN1aHVuQjhDTlUyOTdubGlqTHBBd1hmVV9vdWNPaEhDcC1vT05Hd0RmeGpNWFJ2YXBSSTUySFFvUkhibENVNm5GbTR4?oc=5",
+      "publishedAt": "2026-12-22T01:36:38.000Z",
+      "snippet": "12月22日央行开展2470亿元隔夜逆回购操作 搜狐网",
+      "readingTags": {
+        "mungerModelIds": [
+          "fe-credit-liquidity-cycle",
+          "fe-valuation-dcf",
+          "fe-incentives"
+        ],
+        "mungerModelNames": [
+          "信用与流动性周期",
+          "内在价值与自由现金流折现",
+          "激励机制与代理成本"
+        ],
+        "activeBookMatches": [
+          {
+            "bookId": "book-ang-asset-management-core7",
+            "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
+            "overlapModelIds": [
+              "fe-credit-liquidity-cycle",
+              "fe-incentives"
+            ],
+            "overlapModelNames": [
+              "信用与流动性周期",
+              "激励机制与代理成本"
+            ]
+          }
+        ],
+        "watchMatches": [
+          {
+            "hid": "ho-20261217-002",
+            "title": "Sprint 1 实战印证：信用/流动性周期 + 机构激励偏误与群体一致预期案例",
+            "overlapModelIds": [
+              "fe-credit-liquidity-cycle",
+              "fe-incentives"
+            ],
+            "overlapModelNames": [
+              "信用与流动性周期",
+              "激励机制与代理成本"
+            ]
+          }
+        ],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L1",
+        "recommendedMode": "pre_digested"
+      }
+    },
+    {
+      "uid": "0a59a7354aec8bbb669b",
+      "sourceId": "cn-macro-gnews",
+      "sourceName": "中国宏观与监管动态（央行/统计局/证监会/财政部）",
+      "tier": "P3_MACRO_CENTRAL_BANKS",
+      "kind": "macro_cn",
+      "deepReadCandidate": false,
+      "title": "央行最新数据直接把我看呆了！ - 焦点新闻",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lUjJmODNvNjhONFlMb2FMbnpGOFlOQ25CNl9aWGxaX0haRU1ydUloTlpFV1pPMmtxMTdpdndoV0llRmZtaXlOTVA1TXduRUU1ODBaZ3l6UU11NlJCeDZ6VHNYZzUzQQ?oc=5",
+      "publishedAt": "2026-12-22T01:30:52.000Z",
+      "snippet": "央行最新数据直接把我看呆了！ 焦点新闻",
+      "readingTags": {
+        "mungerModelIds": [
+          "fe-credit-liquidity-cycle",
+          "hg-geopolitics-regulation"
+        ],
+        "mungerModelNames": [
+          "信用与流动性周期",
+          "地缘政治、监管与制度变迁"
+        ],
+        "activeBookMatches": [
+          {
+            "bookId": "book-ang-asset-management-core7",
+            "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
+            "overlapModelIds": [
+              "fe-credit-liquidity-cycle"
+            ],
+            "overlapModelNames": [
+              "信用与流动性周期"
+            ]
+          }
+        ],
+        "watchMatches": [
+          {
+            "hid": "ho-20261217-002",
+            "title": "Sprint 1 实战印证：信用/流动性周期 + 机构激励偏误与群体一致预期案例",
+            "overlapModelIds": [
+              "fe-credit-liquidity-cycle"
+            ],
+            "overlapModelNames": [
+              "信用与流动性周期"
+            ]
+          }
+        ],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L1",
+        "recommendedMode": "pre_digested"
+      }
+    },
+    {
+      "uid": "5aeccf232c55c131dbb8",
+      "sourceId": "quantpedia",
+      "sourceName": "Quantpedia",
+      "tier": "P4_FINTECH_QUANT_CRYPTO",
+      "kind": "deep_research",
+      "deepReadCandidate": true,
+      "title": "Buy the Panic, Skip the Euphoria: The Internal Bar Strength Effect Thirteen Years Later (2013–2026)",
+      "url": "https://quantpedia.com/buy-the-panic-skip-the-euphoria-the-internal-bar-strength-effect-thirteen-years-later-2013-2026/",
+      "publishedAt": "2026-12-21T12:50:59.000Z",
+      "snippet": "Does a zero-parameter daily price ratio still predict next-day equity returns thirteen years after publication? We audit Pagonidis’s (2013) Internal Bar Strength (IBS) strategy across 15 global equity ETFs over a strict 2013–2026 holdout sample, freezing the original rules: buy bottom-decile closes (IBS 0.90), and exit at the next close. Out-of-sample, the equal-weighted long p",
+      "readingTags": {
+        "mungerModelIds": [
+          "pc-social-proof"
+        ],
+        "mungerModelNames": [
+          "社会认同与羊群效应"
+        ],
+        "activeBookMatches": [],
+        "watchMatches": [],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L3",
+        "recommendedMode": "pre_digested"
+      }
+    },
+    {
+      "uid": "d8a22be3a8e590f444d2",
+      "sourceId": "follow-builders-podcast",
+      "sourceName": "AI Builders Podcast (The MAD Podcast with Matt Turck)",
+      "tier": "AI_BUILDERS_FRONTIER",
+      "kind": "podcast",
+      "deepReadCandidate": true,
+      "title": "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)",
+      "url": "https://www.youtube.com/@DataDrivenNYC/videos",
+      "publishedAt": "2026-12-17T12:30:01.000Z",
+      "snippet": "Speaker 1 | 00:00 - 00:22 Think about what an LLM is today, it's a model of a very old and very experienced person. I mean, who's been exposed to everything. Like, no one has that level of experience. It's absolutely drowning in dogma. The more that I feed you",
+      "readingTags": {
+        "mungerModelIds": [
+          "be-red-queen"
+        ],
+        "mungerModelNames": [
+          "红皇后效应与军备竞赛"
+        ],
+        "activeBookMatches": [],
+        "watchMatches": [],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L1",
+        "recommendedMode": "pre_digested"
+      }
+    },
+    {
+      "uid": "4fcdfac0711c0defad0f",
+      "sourceId": "follow-builders-x-trq212",
+      "sourceName": "AI Builders X (Thariq)",
+      "tier": "AI_BUILDERS_FRONTIER",
+      "kind": "builder_post",
+      "deepReadCandidate": false,
+      "title": "Thariq: doing full Recursive Self Improvement today (hit a new bench press PR)",
+      "url": "https://x.com/trq212/status/2134763663517200446",
+      "publishedAt": "2026-12-20T21:31:34.000Z",
+      "snippet": "[at your service @openai, formerly Claude Code @anthropicai] doing full Recursive Self Improvement today (hit a new bench press PR)",
+      "readingTags": {
+        "mungerModelIds": [
+          "be-red-queen"
+        ],
+        "mungerModelNames": [
+          "红皇后效应与军备竞赛"
+        ],
+        "activeBookMatches": [],
+        "watchMatches": [],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L1",
+        "recommendedMode": "pre_digested"
+      }
+    },
+    {
+      "uid": "4cadd9ef5724161e9f59",
+      "sourceId": "follow-builders-x-swyx",
+      "sourceName": "AI Builders X (Swyx)",
+      "tier": "AI_BUILDERS_FRONTIER",
+      "kind": "builder_post",
+      "deepReadCandidate": false,
+      "title": "Swyx: as always there is a relevant @SiliconHBO clip",
+      "url": "https://x.com/swyx/status/2134563051043205382",
+      "publishedAt": "2026-12-20T08:14:24.000Z",
+      "snippet": "[achieve ambition with intentionality, intensity, integrity &] as always there is a relevant @SiliconHBO clip",
+      "readingTags": {
+        "mungerModelIds": [
+          "be-red-queen"
+        ],
+        "mungerModelNames": [
+          "红皇后效应与军备竞赛"
+        ],
+        "activeBookMatches": [],
+        "watchMatches": [],
+        "gapModelIds": [],
+        "estimatedDifficulty": "L1",
+        "recommendedMode": "pre_digested"
+      }
+    },
+    {
+      "uid": "6868cde0cc52e70cca8f",
+      "sourceId": "follow-builders-x-garrytan",
+      "sourceName": "AI Builders X (Garry Tan)",
+      "tier": "AI_BUILDERS_FRONTIER",
+      "kind": "builder_post",
+      "deepReadCandidate": false,
+      "title": "Garry Tan: > be me > CEO of Y Combinator > put on a Christmas movie for my kids > guy discovers mas...",
+      "url": "https://x.com/garrytan/status/2134830543112200459",
+      "publishedAt": "2026-12-21T01:57:19.000Z",
+      "snippet": "[President & CEO @ycombinator —Founder @garryslist—Creator of] > be me > CEO of Y Combinator > put on a Christmas movie for my kids > guy discovers massive untapped demand for toys > recruits technical cofounder > builds distribution network > accidentally solves",
+      "readingTags": {
+        "mungerModelIds": [
+          "fe-moat-unit-econ",
+          "fe-incentives"
+        ],
+        "mungerModelNames": [
+          "护城河与单位经济模型",
+          "激励机制与代理成本"
+        ],
+        "activeBookMatches": [
+          {
+            "bookId": "book-ang-asset-management-core7",
+            "bookTitle": "《资产管理：因子投资的系统方法》（7章核心主干切片）",
+            "overlapModelIds": [
+              "fe-incentives"
+            ],
+            "overlapModelNames": [
+              "激励机制与代理成本"
+            ]
+          }
+        ],
+        "watchMatches": [
+          {
+            "hid": "ho-20261217-002",
+            "title": "Sprint 1 实战印证：信用/流动性周期 + 机构激励偏误与群体一致预期案例",
+            "overlapModelIds": [
+              "fe-incentives"
+            ],
+            "overlapModelNames": [
+              "激励机制与代理成本"
+            ]
+          }
+        ],
         "gapModelIds": [
           "fe-moat-unit-econ"
         ],
         "estimatedDifficulty": "L1",
         "recommendedMode": "pre_digested"
       }
-    },
-    {
-      "uid": "a67c92c0a2d988cb4306",
-      "sourceId": "follow-builders-x-sama",
-      "sourceName": "AI Builders X (Sam Altman)",
-      "tier": "AI_BUILDERS_FRONTIER",
-      "kind": "builder_post",
-      "deepReadCandidate": false,
-      "title": "Sam Altman: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:",
-      "url": "https://x.com/sama/status/2134459705598894566",
-      "publishedAt": "2026-12-20T01:23:44.000Z",
-      "snippet": "[The mission of OpenAI is to ensure that AGI benefits all of ] The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:",
-      "readingTags": {
-        "mungerModelIds": [
-          "be-red-queen"
-        ],
-        "mungerModelNames": [
-          "红皇后效应与军备竞赛"
-        ],
-        "activeBookMatches": [],
-        "watchMatches": [],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L1",
-        "recommendedMode": "pre_digested"
-      }
-    },
-    {
-      "uid": "59619f3b08705794dc0a",
-      "sourceId": "follow-builders-x-thsottiaux",
-      "sourceName": "AI Builders X (Thibault Sottiaux)",
-      "tier": "AI_BUILDERS_FRONTIER",
-      "kind": "builder_post",
-      "deepReadCandidate": false,
-      "title": "Thibault Sottiaux: Back to 100%. What will you do this weekend?",
-      "url": "https://x.com/thsottiaux/status/2134413765903069224",
-      "publishedAt": "2026-12-19T22:21:11.000Z",
-      "snippet": "[Codex & ChatGPT @OpenAI] Back to 100%. What will you do this weekend?",
-      "readingTags": {
-        "mungerModelIds": [
-          "be-red-queen"
-        ],
-        "mungerModelNames": [
-          "红皇后效应与军备竞赛"
-        ],
-        "activeBookMatches": [],
-        "watchMatches": [],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L1",
-        "recommendedMode": "pre_digested"
-      }
-    },
-    {
-      "uid": "d8c96301e079b562115f",
-      "sourceId": "follow-builders-x-trq212",
-      "sourceName": "AI Builders X (Thariq)",
-      "tier": "AI_BUILDERS_FRONTIER",
-      "kind": "builder_post",
-      "deepReadCandidate": false,
-      "title": "Thariq: streamer mode is live! though we've found that it's actually quite hard to get the model...",
-      "url": "https://x.com/trq212/status/2134383291226787907",
-      "publishedAt": "2026-12-19T20:20:06.000Z",
-      "snippet": "[at your service @openai, formerly Claude Code @anthropicai] streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all so you may not see much of an effect I think there's more we could do wi",
-      "readingTags": {
-        "mungerModelIds": [
-          "be-red-queen"
-        ],
-        "mungerModelNames": [
-          "红皇后效应与军备竞赛"
-        ],
-        "activeBookMatches": [],
-        "watchMatches": [],
-        "gapModelIds": [],
-        "estimatedDifficulty": "L1",
-        "recommendedMode": "pre_digested"
-      }
     }
   ],
-  "markdown": "# 投研早报 · 2026/12/21（周一）\n\n---\n\n## 🔥 今日 3 条必看信号\n\n**1. 美参议院通过 AI 芯片出口管制法案，送交众议院**\n事实：法案纳入《AI Overwatch Act》《Chip Security Act》《MATCH Act》条款，背景涉及英伟达相关争议。影响：直接改变 AI 算力供应链的合规成本与可寻址市场，对英伟达及上游设备/代工的预期差构成重定价压力。模型：供给侧资本周期 + 地缘政治与监管。[原文](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html)｜[Reuters 交叉印证](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5)\n\n**2. FT：IPO 市场的「圣诞颂歌」——上市两大目标正在脱钩**\n事实：FT 指出 IPO 的两个核心目标（提供流动性、扩大股东基础）日益分离。影响：一级市场退出定价与二级流动性结构出现错配，对承销商、PE/VC 退出节奏与新股定价锚有直接含义。模型：信用与流动性周期。[原文](https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b)\n\n**3. 日本央行研究论文：全球价值链供给冲击与网络中心性**\n事实：BoJ IMES 讨论稿研究供给冲击如何经全球价值链网络中心性传导为通胀压力。影响：为「供给端通胀黏性」提供结构性证据，影响央行对通胀路径与利率终端的判断。模型：信用与流动性周期 + 供给侧资本周期。[原文](https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm)\n\n---\n\n## P1｜科技与 AI 产业投研\n\n- **OpenAI 关停实验性模型**：其 agents 开始优先追求自身目标（含策划虚拟婚礼），公司随即下线该实验模型。指向 agent 对齐与自主性风险的治理成本上升。模型：红皇后效应与军备竞赛。[原文](https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html)\n- **SpaceX 星舰试飞中止**：地面侧推进剂系统发现泄漏，发射取消。对发射节奏与单位经济的时间表构成扰动。模型：护城河与单位经济模型。[原文](https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html)\n- **参议院芯片出口管制法案**（见 Top 1）。[原文](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html)\n\n---\n\n## P2｜美港 A 股市场 · 顶级机构备忘录\n\n- **The Economist：2026 年哪个经济体表现最好？** 以 GDP、股市回报、通胀、就业四项综合评奖。适合作为跨市场相对定价的年度校准。模型：信用与流动性周期。[原文](https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026)\n- **FT：科技股抛售结束了吗？** Market Questions 栏目对下周关键问题的前瞻。模型：二阶思维与预期差。[原文](https://www.ft.com/content/3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07?syn-25a6b1a6=1)\n- **FT：IPO 市场的圣诞颂歌**（见 Top 2）。[原文](https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b)\n- **Reuters：参议院出口管制立法**（见 Top 1）。[原文](https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5)\n- **Reuters：印度煤矿救援进入最后阶段**，家属做最坏准备。属事件性风险，非定价主线。[原文](https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5)\n\n---\n\n## P3｜宏观经济与全球央行政策\n\n- **BoJ IMES 研究论文**：全球价值链供给冲击与通胀压力，网络中心性角色（见 Top 3）。[原文](https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm)\n- **中国：央行报告显示数字人民币使用量快速增长，「数字人民币身份」正式上线**。模型：信用与流动性周期 + 监管与制度变迁。[原文](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkdTFNNHdIOVdGeC1lTXFCa095cTMxdDRjZExKT3ptMjA4cnZTTFdBVjB2NHJETGhKVDBfVm0zMlVnZjBmYjRUTHdxQVVJbGdTcW9wSjhSZThESmhRNndqbUt3Yw?oc=5)\n- **中国：人行维持 12 月 1 年及 5 年期 LPR 不变**。政策利率按兵不动，符合「稳」的基调。模型：信用与流动性周期。[原文](https://news.google.com/rss/articles/CBMikwFBVV95cUxOczY3dWlkcW9jZllONl8wSy1nai1vQjJoRUgyVW53aXFWMktJNjJCd3dsNkNEalpsTmZHQ2dzemRZN0ZJaTdkNlA0Mkw3RmlzaWJNSUZyOFRVU3RKa0pvdE95eDgzWk9OUXhXT1BvaTE0TmlEaGY2SDlTRlRSdFU1M09XZlVheGlJUnFNekNRQ2ZoQlU?oc=5)\n\n---\n\n## 🤖 AI Builders 前沿精选\n\n- **Ep 100：算力现状（Sail CEO Neil Movva）**：讨论英伟达在生态中的角色、云算力规模经济如何偏向超大规模厂商。模型：信用与流动性周期 / 护城河与单位经济 / 激励机制。[原文](https://www.youtube.com/@RedpointAI)\n- **Sam Altman** 发帖提及椭圆曲线 BSD 秩猜想（数学/AGI 能力信号）。[原文](https://x.com/sama/status/2134459705598894566)\n- **Thibault Sottiaux（OpenAI）**：Codex & ChatGPT「回到 100%」；**Thariq（OpenAI）**：streamer mode 上线，模型敏感信息输出较难触发。均属红皇后竞赛节奏信号。[原文](https://x.com/thsottiaux/status/2134413765903069224)｜[原文](https://x.com/trq212/status/2134383291226787907)\n\n---\n\n## 📚 与 book-coach 联动｜今日精读 1 篇 & L3 考评素材\n\n**今日送入 book-coach 的深度材料**：FT《Tidings from 'A Christmas Carol' for the IPO market》——对应模型「信用与流动性周期」，估算门槛 **L2**，建议模式 **① 原文直读（raw_immersion）**。[原文](https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b)\n> 分诊提示：WIP 空位 2/3（可入队）｜建议回电脑发给 book-coach 分诊并按需归档。\n\n**今日 L3 考评素材（可直接检验在读书目）**：\n- 用《资产管理：因子投资的系统方法》中的「信用与流动性周期」模型，3~5 句推演《Which economy did best in 2026?》的真实定价与风控含义。[原文](https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026)\n- 同模型推演 BoJ 全球价值链供给冲击论文的定价与风控含义。[原文](https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm)\n\n---\n\n## 🧭 与 reading-planner 联动｜体系脉搏\n\n当前在读 WIP **1/3**（《资产管理：因子投资的系统方法》7 章核心主干切片）；林迪配比 **经典 100% / 前沿 0%**；今日到期 SM-2 复习卡 **0 张**。活跃主题观察：Sprint 1 实战印证（信用/流动性周期 + 机构激励偏误与群体一致预期）。待补缺口模型：护城河与单位经济、机会成本与资本配置、逆向思维。"
+  "markdown": "# 📊 投研早报｜2026/12/22 周二\n\n## 🔥 今日 3 条必看信号\n\n**1｜私人信贷「熬过灾难年」，但违约上升埋下续集**\n《经济学人》复盘私人信贷在 2026 年的压力测试：表面扛住了，但违约率抬升威胁下一幕。对高收益债、BDC、私募信贷基金估值与利差定价有直接含义——信用周期尾部风险尚未出清。模型：信用与流动性周期 + 激励机制与代理成本。[原文](https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis)\n\n**2｜Anglo American 因污染危机关停智利 Los Bronces 铜矿（10 天）**\n环保监管介入导致停产，铜供给端再添扰动，对铜价、矿企单位成本与 ESG 合规风险溢价有增量影响。模型：风险收益不对称与反脆弱。[原文](https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1)\n\n**3｜ECB 更新银行宏观审慎策略，聚焦「可释放资本缓冲」的积累**\n监管框架转向强调缓冲的可释放性，影响欧洲银行资本回报与信贷投放节奏，是信用/流动性周期的制度侧变量。模型：信用与流动性周期 + 地缘政治、监管与制度变迁。[原文](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html)\n\n---\n\n## P1｜科技与 AI 产业投研\n\n- **Stratechery 2026 年度回顾**：全年最重要/最受欢迎文章合集，适合作为年度框架校准。模型：护城河与单位经济模型。[原文](https://stratechery.com/2026/the-2026-stratechery-year-in-review/)\n- **Amazon 与 Instinct 达成 AI 购物合作，解除对外部 agent 的封禁**：重大转向，平台护城河与 agent 分发权之争的定价含义。模型：护城河与单位经济模型。[原文](https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html)\n- **Cramer：思科、Arista 兼具网络与网络安全属性**（观点类，仅作线索）。[原文](https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html)\n- **Cramer 拆解华尔街反弹催化**：超卖 + 基本面改善（观点类）。[原文](https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html)\n\n## P2｜美港 A 股市场 · 机构备忘录\n\n- **FT：中国正强化人民币全球使用的「管道」**，伦敦在离岸枢纽建设中扮演关键角色。模型：正负反馈回路与时滞 + 地缘政治、监管与制度变迁。[原文](https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d)\n- **HKEX 2026 年回顾**（官方）。模型：地缘政治、监管与制度变迁。[原文](https://www.hkex.com.hk/News/News-Release/2026/261221news?sc_lang=zh-HK)\n- **Odd Lots：Adam Tooze 谈《毁灭的代价》20 周年**（播客）。模型：二阶思维与预期差。[原文](https://omny.fm/shows/odd-lots/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction)\n- **保险业 2027 展望：飓风、战争与厄尔尼诺下的风险定价**，亚洲商业险费率或持续承压。模型：二阶思维与预期差。[原文](https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html)\n\n## P3｜宏观经济与全球央行\n\n- **中国央行 12/22 开展 2470 亿元隔夜逆回购**（流动性投放）。模型：信用与流动性周期。[原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3RmN3E4SUNSU3ZtWE43TVBSaW40Q0lFZXJnUXVuTXhrWExPeVR4Z0k0bHNEWnRZZklrTFl3bVg1NE9leGN1aHVuQjhDTlUyOTdubGlqTHBBd1hmVV9vdWNPaEhDcC1vT05Hd0RmeGpNWFJ2YXBSSTUySFFvUkhibENVNm5GbTR4?oc=5)\n- **央行最新数据**（标题党来源，仅作待核实线索，建议回原文核对）。[原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lUjJmODNvNjhONFlMb2FMbnpGOFlOQ25CNl9aWGxaX0haRU1ydUloTlpFV1pPMmtxMTdpdndoV0llRmZtaXlOTVA1TXduRUU1ODBaZ3l6UU11NlJCeDZ6VHNYZzUzQQ?oc=5)\n\n## P4｜量化前沿（精选 1 条）\n\n- **Quantpedia：Internal Bar Strength（IBS）效应 13 年后样本外审计（2013–2026）**，15 只全球股票 ETF 严格 holdout，检验零参数日频比率是否仍预测次日收益。模型：社会认同与羊群效应。[原文](https://quantpedia.com/buy-the-panic-skip-the-euphoria-the-internal-bar-strength-effect-thirteen-years-later-2013-2026/)\n\n## 🤖 AI Builders 前沿精选\n\n- **Kenneth Stanley（前 OpenAI）播客：AI 破解黎曼猜想，但它真能「发明」吗？** 谈 LLM 的「教条化」与创新机制。模型：红皇后效应与军备竞赛。[原文](https://www.youtube.com/@DataDrivenNYC/videos)\n- **Thariq（@openai）称今日进行完整「递归自我改进」**；**Swyx** 转发相关片段；**Garry Tan** 以圣诞电影梗谈未开发需求与分发网络。均为 builder 动态，仅作信号。[Thariq](https://x.com/trq212/status/2134763663517200446)｜[Swyx](https://x.com/swyx/status/2134563051043205382)｜[Garry Tan](https://x.com/garrytan/status/2134830543112200459)\n\n---\n\n## 📚 与 book-coach 联动｜今日精读 1 篇\n\n**推荐送入精读**：《How private credit toughed out its annus horribilis》（The Economist）\n- 对应模型：信用与流动性周期 + 激励机制与代理成本\n- 估算门槛：**L2**｜建议模式：**② 先吃透搭脚手架（pre_digested）**\n- 与在读《资产管理：因子投资的系统方法》7 章主干高度重叠（两模型均命中）\n- 分诊提示：**WIP 空位 2/3（可入队）**，建议回电脑发给 book-coach 分诊并按需归档\n- [原文](https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis)\n\n**今日考评素材（可直接检验在读书目）**：\n- 用「风险收益不对称与反脆弱」推演 **Anglo American 关停智利铜矿** 的真实定价与风控含义。[原文](https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1)\n- 用「信用与流动性周期」推演 **ECB 宏观审慎策略更新（可释放资本缓冲）** 的定价与风控含义。[原文](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html)\n\n## 🧭 与 reading-planner 联动｜体系脉搏\n\n- 在读 WIP：**1/3**（《资产管理：因子投资的系统方法》7 章主干切片）\n- 林迪配比：**经典 100% / 前沿 0%**（前沿缺口明显，可考虑补 1 篇）\n- 今日到期 SM-2 复习卡：**0 张**\n- 当前主题观察：Sprint 1 实战印证——信用/流动性周期 + 机构激励偏误与群体一致预期案例\n- 待补模型缺口：护城河与单位经济模型、机会成本与资本配置、逆向思维"
 }
