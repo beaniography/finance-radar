@@ -1,65 +1,70 @@
-# 📊 投研早报｜2026/12/22 周二
+# 📊 投研早报 · 2026/12/23 周三
+
+---
 
 ## 🔥 今日 3 条必看信号
 
-**1｜私人信贷「熬过灾难年」，但违约上升埋下续集**
-《经济学人》复盘私人信贷在 2026 年的压力测试：表面扛住了，但违约率抬升威胁下一幕。对高收益债、BDC、私募信贷基金估值与利差定价有直接含义——信用周期尾部风险尚未出清。模型：信用与流动性周期 + 激励机制与代理成本。[原文](https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis)
+**1. 芯片出口管制立法推进，费城半导体承压、纳指收低**
+美国国会周一通过收紧对华先进 AI 芯片出口的法案，特朗普对是否签署仅回应"we'll see"；同日英伟达遭下调评级，标普 500 与纳指收跌。→ 影响：AI 算力链的**政策折价**重新定价，中国需求敞口与替代链（国产算力）预期差扩大。→ 模型：供给侧资本周期 + 地缘政治/监管。[原文](https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1)｜[原文](https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html)｜[原文](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5)
 
-**2｜Anglo American 因污染危机关停智利 Los Bronces 铜矿（10 天）**
-环保监管介入导致停产，铜供给端再添扰动，对铜价、矿企单位成本与 ESG 合规风险溢价有增量影响。模型：风险收益不对称与反脆弱。[原文](https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1)
+**2. 欧元或创十余年最大年度跌幅**
+法国债市抛售叠加高能源价格，抹去去年大部分涨幅。→ 影响：欧元区**信用与流动性周期**转向，欧债利差与欧元资产估值承压，美元相对强势延续。→ 模型：信用与流动性周期 + 供给侧资本周期。[原文](https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1)
 
-**3｜ECB 更新银行宏观审慎策略，聚焦「可释放资本缓冲」的积累**
-监管框架转向强调缓冲的可释放性，影响欧洲银行资本回报与信贷投放节奏，是信用/流动性周期的制度侧变量。模型：信用与流动性周期 + 地缘政治、监管与制度变迁。[原文](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html)
+**3. IMF 警告乌克兰债务，尽管新增 16 亿美元融资**
+战争持续下主权偿付能力存疑。→ 影响：新兴市场主权信用风险溢价与重组预期，对 EM 债与相关银行敞口构成压力测试。→ 模型：信用与流动性周期 + DCF 内在价值。[原文](https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5)
 
 ---
 
 ## P1｜科技与 AI 产业投研
 
-- **Stratechery 2026 年度回顾**：全年最重要/最受欢迎文章合集，适合作为年度框架校准。模型：护城河与单位经济模型。[原文](https://stratechery.com/2026/the-2026-stratechery-year-in-review/)
-- **Amazon 与 Instinct 达成 AI 购物合作，解除对外部 agent 的封禁**：重大转向，平台护城河与 agent 分发权之争的定价含义。模型：护城河与单位经济模型。[原文](https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html)
-- **Cramer：思科、Arista 兼具网络与网络安全属性**（观点类，仅作线索）。[原文](https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html)
-- **Cramer 拆解华尔街反弹催化**：超卖 + 基本面改善（观点类）。[原文](https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html)
-
-## P2｜美港 A 股市场 · 机构备忘录
-
-- **FT：中国正强化人民币全球使用的「管道」**，伦敦在离岸枢纽建设中扮演关键角色。模型：正负反馈回路与时滞 + 地缘政治、监管与制度变迁。[原文](https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d)
-- **HKEX 2026 年回顾**（官方）。模型：地缘政治、监管与制度变迁。[原文](https://www.hkex.com.hk/News/News-Release/2026/261221news?sc_lang=zh-HK)
-- **Odd Lots：Adam Tooze 谈《毁灭的代价》20 周年**（播客）。模型：二阶思维与预期差。[原文](https://omny.fm/shows/odd-lots/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction)
-- **保险业 2027 展望：飓风、战争与厄尔尼诺下的风险定价**，亚洲商业险费率或持续承压。模型：二阶思维与预期差。[原文](https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html)
-
-## P3｜宏观经济与全球央行
-
-- **中国央行 12/22 开展 2470 亿元隔夜逆回购**（流动性投放）。模型：信用与流动性周期。[原文](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc3RmN3E4SUNSU3ZtWE43TVBSaW40Q0lFZXJnUXVuTXhrWExPeVR4Z0k0bHNEWnRZZklrTFl3bVg1NE9leGN1aHVuQjhDTlUyOTdubGlqTHBBd1hmVV9vdWNPaEhDcC1vT05Hd0RmeGpNWFJ2YXBSSTUySFFvUkhibENVNm5GbTR4?oc=5)
-- **央行最新数据**（标题党来源，仅作待核实线索，建议回原文核对）。[原文](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lUjJmODNvNjhONFlMb2FMbnpGOFlOQ25CNl9aWGxaX0haRU1ydUloTlpFV1pPMmtxMTdpdndoV0llRmZtaXlOTVA1TXduRUU1ODBaZ3l6UU11NlJCeDZ6VHNYZzUzQQ?oc=5)
-
-## P4｜量化前沿（精选 1 条）
-
-- **Quantpedia：Internal Bar Strength（IBS）效应 13 年后样本外审计（2013–2026）**，15 只全球股票 ETF 严格 holdout，检验零参数日频比率是否仍预测次日收益。模型：社会认同与羊群效应。[原文](https://quantpedia.com/buy-the-panic-skip-the-euphoria-the-internal-bar-strength-effect-thirteen-years-later-2013-2026/)
-
-## 🤖 AI Builders 前沿精选
-
-- **Kenneth Stanley（前 OpenAI）播客：AI 破解黎曼猜想，但它真能「发明」吗？** 谈 LLM 的「教条化」与创新机制。模型：红皇后效应与军备竞赛。[原文](https://www.youtube.com/@DataDrivenNYC/videos)
-- **Thariq（@openai）称今日进行完整「递归自我改进」**；**Swyx** 转发相关片段；**Garry Tan** 以圣诞电影梗谈未开发需求与分发网络。均为 builder 动态，仅作信号。[Thariq](https://x.com/trq212/status/2134763663517200446)｜[Swyx](https://x.com/swyx/status/2134563051043205382)｜[Garry Tan](https://x.com/garrytan/status/2134830543112200459)
+- **Anthropic 量子研究缓解比特币安全担忧，BTC 反弹**：Claude 团队研究显示 AI 进展暂未使比特币网络易受攻击，投资者恐慌缓和。→ 模型：红皇后效应。[原文](https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html)
+- **Invest Like the Best EP.506：Jeremy Stern 谈 AI 阴影下的艺术、文化与政治**：以"human excellence"为线索讨论人类卓越的不可替代性。→ 模型：护城河与单位经济。[原文](https://colossus.com/episode/human-watermarks/)
+- **Stratechery 进入冬歇（12/22–1/4）**：Update 将于 1 月 5 日恢复，Sharp Tech/Sharp China 等节目 1 月 4 日当周回归。→ 模型：地缘政治与制度变迁。[原文](https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/)
+- *（Cramer 荐股类内容信噪比低，略）*
 
 ---
 
-## 📚 与 book-coach 联动｜今日精读 1 篇
+## P2｜美港 A 股市场 · 机构备忘录
 
-**推荐送入精读**：《How private credit toughed out its annus horribilis》（The Economist）
-- 对应模型：信用与流动性周期 + 激励机制与代理成本
-- 估算门槛：**L2**｜建议模式：**② 先吃透搭脚手架（pre_digested）**
-- 与在读《资产管理：因子投资的系统方法》7 章主干高度重叠（两模型均命中）
-- 分诊提示：**WIP 空位 2/3（可入队）**，建议回电脑发给 book-coach 分诊并按需归档
-- [原文](https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis)
+- **Klement on Investing：AI 模型为何可能让我们都变成"羊群"**：讨论 AI 对群体一致预期与独立判断的侵蚀。→ 模型：二阶思维与预期差。[原文](https://klementoninvesting.substack.com/p/why-ai-models-threaten-to-make-sheep)
+- **港交所推出先进制造指数**：为先进制造板块提供新基准与产品载体。→ 模型：地缘政治与制度变迁。[原文](https://www.hkex.com.hk/News/News-Release/2026/261222news?sc_lang=zh-HK)
 
-**今日考评素材（可直接检验在读书目）**：
-- 用「风险收益不对称与反脆弱」推演 **Anglo American 关停智利铜矿** 的真实定价与风控含义。[原文](https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1)
-- 用「信用与流动性周期」推演 **ECB 宏观审慎策略更新（可释放资本缓冲）** 的定价与风控含义。[原文](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html)
+---
 
-## 🧭 与 reading-planner 联动｜体系脉搏
+## P3｜宏观经济与全球央行
 
-- 在读 WIP：**1/3**（《资产管理：因子投资的系统方法》7 章主干切片）
-- 林迪配比：**经典 100% / 前沿 0%**（前沿缺口明显，可考虑补 1 篇）
-- 今日到期 SM-2 复习卡：**0 张**
-- 当前主题观察：Sprint 1 实战印证——信用/流动性周期 + 机构激励偏误与群体一致预期案例
-- 待补模型缺口：护城河与单位经济模型、机会成本与资本配置、逆向思维
+- **日本央行公布 10/29–30 货币政策会议纪要**：关注其对通胀与政策正常化路径的措辞。→ 模型：信用与流动性周期 + 地缘政治。[原文](https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf)
+- **欧元体系就 EU 审慎监管框架改革提出具体建议**：涉及银行资本与流动性规则调整。→ 模型：信用与流动性周期。[原文](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html)
+- **中国央行 12/23 开展 1170 亿元隔夜逆回购**：跨年流动性投放维持平稳。→ 模型：信用与流动性周期 + 激励机制。[原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WamJQQW5iQ05rWHN0Y1pQQl83YmFuMXZwY3Y1ZzZORW5lek1scHRNbUZhTjVoQkYtd1d1NnhISWx6Z05nbVNTbTI5RUNhdGlNR0FCU2pYRVprb0ZieDVESW5TaUdlZ1NC?oc=5)
+- **财政部常军红出席 2026 年第三次金砖财政和央行副手会议**：多边财金协调议题。→ 模型：信用与流动性周期 + 地缘政治。[原文](https://news.google.com/rss/articles/CBMihgFBVV95cUxNS0hKSnAtQ0xqdGg2R0ZYQk9XdWFJSUlmQ3ctcnZ3aDRna093VlZRdWh6ekdLc2pONG5ld0dqTGtxWWhhZjBscjNORUNxa01Ob2o3V20yc2pLZFFJWDlqTENoM2dTVXZpUjNoTC0wZDY0Z0M4Umpiam1VTmhpQURpd3laV2F3QQ?oc=5)
+
+---
+
+## P4｜量化前沿（精选 1 条）
+
+- **Quantpedia：Internal Bar Strength 效应再检验 II**：对 Pagonidis(2013) IBS 策略（16 只股票 ETF、底部十分位买入、持有 1 日）做星期效应、日内位置与趋势条件的三层稳健性压力测试。→ 模型：幂律分布与肥尾风险。[原文](https://quantpedia.com/the-internal-bar-strength-effect-revisited-ii-calendar-and-trend-robustness-of-the-ibs-after-2013/)
+
+---
+
+## 🤖 AI Builders 前沿精选
+
+- **YC 为 AI 重构自身（Jared Friedman, Latent Space）**：称 AI 时代 YC 三个月内 0→200 万美元 ARR 已"常规化"，此前历史上几乎不可能。[原文](https://www.youtube.com/watch?v=Jb9useQG_TE)
+- **Sam Altman**：预告"非常非常强的新模型"，强调前沿 AI 助力科学发现与发明。[原文](https://x.com/sama/status/2135018874408239401)
+- **Anthropic 侧**：Claude Code 至 1/3 提供最高 2x 用量（Opus 5.6 / Sonnet 5.6）；Alex Albert 展示 Opus 5.6 一次性代码生成赛车模拟。[原文](https://x.com/bcherny/status/2135104183485501802)｜[原文](https://x.com/alexalbert__/status/2135115179168072052)
+
+---
+
+## 📚 与 book-coach 联动
+
+**今日精读推荐**：FT《Euro set for biggest yearly drop in more than a decade》— 对应模型「信用与流动性周期 + 供给侧资本周期」，估算门槛 **L2**，建议模式 **① 原文直读**。[原文](https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1)
+> 分诊提示：WIP 空位 2/3（可入队）｜建议回电脑发给 book-coach 分诊并按需归档。
+
+**Level 3 考评素材（可直接检验当前精读）**：
+- 用《资产管理：因子投资的系统方法》的「信用与流动性周期」模型，3~5 句推演 **IMF 警告乌克兰债务** 的真实定价与风控含义。[原文](https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5)
+- 同模型推演 **日本央行 10 月会议纪要** 的政策正常化定价含义。[原文](https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf)
+
+---
+
+## 🧭 与 reading-planner 联动
+
+当前 WIP **1/3**（《资产管理：因子投资的系统方法》7 章核心主干切片）｜林迪配比 **经典 100% / 前沿 0%**｜今日到期 SM-2 复习卡 **0 张**｜在追专题：Sprint 1 实战印证（信用/流动性周期 + 机构激励偏误与群体一致预期）｜待补模型缺口：护城河与单位经济、机会成本与资本配置、逆向思维。
