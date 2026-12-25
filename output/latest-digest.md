@@ -1,46 +1,58 @@
-# 📊 投研早报｜2026/12/24 周四
+# 投研早报 · 2026/12/25（周五）
 
 ## 🔥 今日 3 条必看信号
 
-**1. 美中贸易休战延长 6 个月，但 AI 芯片出口立法仍在权衡**
-事实：美中同意将贸易休战延至 7 月 10 日，同时特朗普正权衡收紧 AI 芯片出口管制的立法。→ 对半导体供应链与出口管制敏感资产构成「时间换空间」的预期差：短期关税尾部风险下降，但芯片管制升级风险未消，估值折价可能从关税转向技术管制。→ 模型：供给侧资本周期 / 地缘政治与制度变迁。[原文](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html)｜[Reuters 版本](https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5)
+**1. 美国拟立法限制中国获取 AI 芯片，北京威胁反制**
+事实：特朗普将签署限制中国 AI 芯片准入的法案，中方表态将反制 [原文](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5)。影响：AI 算力链的出口管制风险溢价上升，国产替代与合规成本两条线同时被重新定价。模型：地缘政治、监管与制度变迁 + DCF。
 
-**2. 阿联酋王室背景投资人从特朗普加密公司撤资**
-事实：FT 报道，受阿布扎比王室支持的投资人从特朗普加密企业撤出，民主党人正加大审查。→ 对加密政治关联资产与中东主权资本配置构成治理/声誉风险重定价，提示「政治关联溢价」可能反向变成折价。→ 模型：二阶思维与预期差。[原文](https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1)
+**2. 日本东京核心通胀创一年半新高，强化 BOJ 继续加息预期**
+事实：东京核心 CPI 升至 1.5 年高位，市场对 BOJ 进一步加息的定价被坐实 [原文](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5)。影响：日元套息交易的融资成本与全球久期定价面临再校准。模型：信用与流动性周期。
 
-**3. Pimco：高收益债 ETF 是应对波动的关键工具**
-事实：Pimco 的 Jerome Schneider 认为高收益固收 ETF 是穿越股市动荡的战略工具，并称市场「并非半空杯」。→ 对信用利差与固收 ETF 资金流有增量含义：机构在波动中偏好流动性更好的信用敞口，需警惕信用周期后段的流动性错配。→ 模型：信用与流动性周期 / 风险收益不对称与反脆弱。[原文](https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html)
+**3. 资产管理行业并购交易额创历史新高**
+事实：承压的资管机构并购规模创纪录，机构通过多元化对冲利润压力 [原文](https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1)。影响：费率压缩下的行业整合加速，规模效应与产品线互补成为估值分化主线。模型：二阶思维与预期差。
 
 ---
 
 ## P1｜科技与 AI 产业投研 · 头部财报
 
-- **TSMC 提交 SEC 6-K（报告期 2026-11-30）**：台积电月度监管文件，关注资本开支与产能节奏对供给侧资本周期的影响。→ 模型：供给侧资本周期 / 地缘政治与制度变迁。[原文](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm)
-- **Tom Lee 为 Bitmine 1.88 亿美元薪酬方案辩护**：Bitmine 年内跌约 51%，以太坊跌 48%，薪酬与业绩背离引发代理成本质疑。→ 模型：护城河与单位经济模型。[原文](https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html)
-- **印度拟限制儿童使用社交媒体与 AI**：全球最大数字市场之一推进儿童数据保护规则，可能对齐 DPDP 法案罚则。→ 对 Meta/OpenAI 等平台合规成本与用户增长构成边际约束。→ 模型：护城河与单位经济模型。[原文](https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html)
+- **Hugging Face CEO 访谈**：开源 vs 前沿模型、OpenAI 相关安全事件与护栏反效果、英伟达与 Hugging Face 交易及开源压低前沿 AI 价格、中美 AI 竞合 [原文](https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source)。模型：激励机制与代理成本 / 地缘政治 / 红皇后效应。
+- **招聘端新信号**： hiring 负责人称「识别 AI 错误、处理模糊性、持续学习」将成为候选人分水岭 [原文](https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html)。模型：激励机制与代理成本。
+- **阿联酋「Spy Sheikh」退出特朗普家族拟设加密银行 49% 股权**，时点正值民主党准备调查相关投资与后续美国政策 [原文](https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html)。模型：地缘政治、监管与制度变迁。
+- **圣诞前夜反弹**：Club 持仓走高，并解释为何不担心 Meta 眼镜受挫 [原文](https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html)。模型：护城河与单位经济模型。
 
 ## P2｜美港 A 股市场 · 顶级机构/投资人备忘录
 
-- **FT：明天的市场，什么会留存？** 数字垄断巨头认为黄金时代正在滑落——对平台型垄断的护城河持久性与估值倍数构成二阶预期差。→ 模型：二阶思维与预期差。[原文](https://www.ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891?syn-25a6b1a6=1)
-- **新兴网络安全公司或在 AI 驱动攻击中占优**：小公司聚焦业务软件层防护而非仅基础设施，可能切走增量预算。→ 模型：供给侧资本周期。[原文](https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html)
-- **俄导弹袭击乌克兰致至少 20 人死亡**：发生在圣诞停火前数小时，地缘尾部风险仍在。→ 模型：内在价值与自由现金流折现。[原文](https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5)
+- **前 BP 掌门人拟任贸易商 Mercuria 董事长**：Murray Auchincloss 于 2025 年 12 月卸任石油巨头 CEO 后转任 [原文](https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1)。模型：激励机制与代理成本。
+- **资管并购创纪录**（见 Top 3）[原文](https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1)。
+- **Odd Lots：Pablo Torre 如何改造体育媒体**——以调查报道（含快船队财务不当行为系列）重塑体育新闻流程 [原文](https://omny.fm/shows/odd-lots/how-pablo-torre-transformed-sports-media)。模型：叙事谬误与事后诸葛亮。
+- **东京核心通胀 1.5 年新高**（见 Top 3）[原文](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5)。
+- **AI 芯片限制法案**（见 Top 3）[原文](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5)。
+- **Rick Heitzmann（FirstMark）**：武器化 AI 使网络安全成为其 2027 年头号配置方向 [原文](https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html)。模型：二阶思维与预期差。
 
 ## P3｜宏观经济与全球央行政策
 
-- **中国央行公开市场开展 585 亿元隔夜逆回购**：短端流动性投放，关注跨年资金面与信用周期传导。→ 模型：信用与流动性周期 / 激励机制与代理成本。[原文](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKWms5U3hBd2JXVTlTc3VkUVdldmhsbUJJdlhWTTYySkNLb0hsaG55ektaVU5UUF9UVDlFVkFRT1JJZmZ3a3ZHTXZqeHJhNGl4WGtXZmhhRnc?oc=5)
-- **国家统计局对全国流通领域开展相关工作**：统计口径动态，关注后续价格与流通数据。→ 模型：信用与流动性周期 / 地缘政治与制度变迁。[原文](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nZTJENzl1NXBfdk9uRFhDNF9IVEk4RDBMWFdjSV81QXhwWjU5VzFUNGRNb290MUsyNzBFQlU0NXFQampSRXgxVDlpYXBqTTQ?oc=5)
+- **ECB Schnabel 接受 FAZ 采访** [原文](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html)。模型：信用与流动性周期。
+- **BOJ 行长植田在经团联恳谈会演讲（AI 与日本经济）** [原文](https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm)。模型：信用与流动性周期。
+- **中国央行 12/25 开展 180 亿元隔夜逆回购** [原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CVXdCQUlBUS1rLWpmbUxUTk56MlBwVF9DTjZucU1fZVozUWlzQnJKcFhvM1pJbnNXc2M1elJzbnUxSldydnVmMEs5YWMyLXN2MW1lbHlvTUVYRGY1QThlUTlqcVJyM2pK?oc=5)。
+- **央行中间价：1 美元对人民币 6.7004 元** [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQUl6V0hMZHpYNUZoTWlYVV9SVlJwUEZDdHB1dWxfaW4zZmczS0VWcE5GZGo2MVRndnh0Yk5lQV8tS3BTclZ4U2lwcnJHWW84M2pyd2wtYmlwMXVNemgyMkxZeU1ESk56T0pxN0lObDZKMGlZOE5ibU9BZWg2TjMzeTJkeFdJSkszeGpNdw?oc=5)。
 
 ## 🤖 AI Builders 前沿精选
 
-- **Jensen Huang × Gavin Baker（No Priors）**：谈 NVIDIA、芯片/模型/AI 全栈与国家安全，红皇后军备竞赛视角。[原文](https://www.youtube.com/@NoPriorsPodcast)
-- **OpenAI Thibault Sottiaux** 提及 6.3 Astra；**Garry Tan** 称新模型能找出自己 10 年前代码的 bug；**Aaron Levie** 讨论软件开发瓶颈从「写代码」转移。→ 模型：红皇后效应 / 激励机制与代理成本 / 约束理论与系统瓶颈。[原文1](https://x.com/thsottiaux/status/2135597714704670741)｜[原文2](https://x.com/garrytan/status/2135385866281607333)｜[原文3](https://x.com/levie/status/2135395649890009359)
+- **Sahil Lavingia 用 Claude 做出 IRS 应用**：AI 交付速度与官僚流程时间尺度的反差 [原文](https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL)。
+- **Sam Altman**：称当前是 AI 的「紧急时刻」，模型在某些重要维度已超越人类，需联邦政府关注 [原文](https://x.com/sama/status/2135841878721589325)。
+- **OpenAI 产品动态**：Codex/ChatGPT 支持为动画、游戏、播客、视频生成音效 [原文](https://x.com/thsottiaux/status/2135894450614550969)；Claude 在 iPhone/Android 上线 widgets，可调用 Opus 5.6 生成样式 [原文](https://x.com/claudeai/status/2135828725987987575)。
 
-## 📚 与 book-coach 联动｜今日精读 & Level 3 考评素材
+## 📚 与 book-coach 联动｜今日精读 1 篇 & Level 3 考评素材
 
-- **今日精读推荐**：FT《Investors backed by powerful UAE royal divest from Trump crypto firm》｜模型：二阶思维与预期差｜难度 **L2**｜建议模式 **① 原文直读（raw_immersion）**｜[原文](https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1)
-  - 分诊提示：WIP 空位 2/3（可入队）｜建议回电脑发给 book-coach 分诊并按需归档。
-- **考评迁移**：用《资产管理：因子投资的系统方法》的「信用与流动性周期 / 风险收益不对称与反脆弱」推演 Pimco 固收 ETF 观点；或用「信用与流动性周期 / 激励机制与代理成本」推演央行 585 亿隔夜逆回购的真实定价与风控含义。
+**今日送入 book-coach 的深度材料**：FT《Former BP boss lined up as chair of trading house Mercuria》[原文](https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1)
+- 对应模型：激励机制与代理成本（fe-incentives）
+- 估算门槛：**L2**｜建议模式：**① 原文直读（raw_immersion）**
+- 分诊提示：WIP 空位 2/3（可入队）｜建议回电脑发给 book-coach 分诊并按需归档
 
-## 🧭 与 reading-planner 联动｜体系脉搏
+**今日考评素材（检验在读《资产管理：因子投资的系统方法》）**：
+- 用「激励机制与代理成本」推演 Hugging Face CEO 访谈中的开源定价与英伟达交易含义 [原文](https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source)。
+- 用同一模型推演「招聘端要求识别 AI 错误」对人力资本定价与风控的含义 [原文](https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html)。
 
-当前 WIP 1/3，在读《资产管理：因子投资的系统方法》（7章核心主干切片）；林迪配比 经典 100% / 前沿 0%；今日到期 SM-2 复习卡 0 张。关注缺口模型：护城河与单位经济、机会成本与资本配置、逆向思维。
+## 🧭 与 reading-planner 联动｜1 行体系脉搏
+
+WIP 1/3（在读《资产管理：因子投资的系统方法》7 章核心主干切片）｜林迪配比：经典 100% / 前沿 0%｜今日到期 SM-2 复习卡：0 张｜当前缺口模型：护城河与单位经济、机会成本与资本配置、逆向思维。
