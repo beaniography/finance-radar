@@ -1,58 +1,42 @@
-# 投研早报 · 2026/12/25（周五）
+# ☕ 投研早报 · 2026/12/26（周六）
 
 ## 🔥 今日 3 条必看信号
 
-**1. 美国拟立法限制中国获取 AI 芯片，北京威胁反制**
-事实：特朗普将签署限制中国 AI 芯片准入的法案，中方表态将反制 [原文](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5)。影响：AI 算力链的出口管制风险溢价上升，国产替代与合规成本两条线同时被重新定价。模型：地缘政治、监管与制度变迁 + DCF。
+**1｜黄金：年末抛售后，华尔街大行看 2027 修复**
+事实：FT 报道，多家华尔街银行认为美国货币宽松、央行与 ETF 持续需求将推动金价在 2027 回升，此前年末出现剧烈抛售。影响：贵金属定价锚从「避险情绪」切回「实际利率+官方购金」双因子，对黄金矿业股与相关 ETF 的预期差在流动性拐点。模型：信用与流动性周期 + 地缘政治/制度变迁。[原文](https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1)
 
-**2. 日本东京核心通胀创一年半新高，强化 BOJ 继续加息预期**
-事实：东京核心 CPI 升至 1.5 年高位，市场对 BOJ 进一步加息的定价被坐实 [原文](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5)。影响：日元套息交易的融资成本与全球久期定价面临再校准。模型：信用与流动性周期。
+**2｜中国 10 年期国债收益率创新低，央行点名「非理性交易」**
+事实：收益率创历史新低，监管层公开关注债市非理性交易。影响：长端利率下行压缩银行/保险利差，同时释放「政策容忍度边界」信号，对利率债久期策略与权益风险偏好构成双向扰动。模型：信用与流动性周期 + 地缘政治/监管。[原文](https://news.google.com/rss/articles/CBMia0FVX3lxTFB1RW9OVERZRXN6ZklUNmEwcmh6UHF5NTQ4YW1lZF8yVi1iWUZ6OE1GbjVhcnpoS0hVTDJBUlg2WjRyZDFmQTBfNFFTakYxNGM0VndmTmNUYWxqN0NVMmxZT1RjMnZYN041eWgw?oc=5)
 
-**3. 资产管理行业并购交易额创历史新高**
-事实：承压的资管机构并购规模创纪录，机构通过多元化对冲利润压力 [原文](https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1)。影响：费率压缩下的行业整合加速，规模效应与产品线互补成为估值分化主线。模型：二阶思维与预期差。
+**3｜AI 武器化推动网络安全成为 2027 主线配置**
+事实：FirstMark 创始人 Rick Heitzmann 称因 AI 驱动攻击激增而「激进加仓」网络安全；CNBC 另指攻击手法仍沿用窃取凭证与钓鱼等熟悉路径。影响：安全支出从「合规成本」转为「AI 时代的强制税」，利好具备切换成本与数据护城河的厂商。模型：护城河与单位经济模型。[原文](https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html) ｜[原文](https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html)
 
 ---
 
-## P1｜科技与 AI 产业投研 · 头部财报
+## P1｜科技与 AI 产业投研
+- 上述网络安全两条为当日 P1 全部增量，核心变量是「AI 攻击成本下降 → 防御方预算刚性上升」，关注安全厂商的净留存率与平台化整合能力。模型：护城河与单位经济。
 
-- **Hugging Face CEO 访谈**：开源 vs 前沿模型、OpenAI 相关安全事件与护栏反效果、英伟达与 Hugging Face 交易及开源压低前沿 AI 价格、中美 AI 竞合 [原文](https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source)。模型：激励机制与代理成本 / 地缘政治 / 红皇后效应。
-- **招聘端新信号**： hiring 负责人称「识别 AI 错误、处理模糊性、持续学习」将成为候选人分水岭 [原文](https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html)。模型：激励机制与代理成本。
-- **阿联酋「Spy Sheikh」退出特朗普家族拟设加密银行 49% 股权**，时点正值民主党准备调查相关投资与后续美国政策 [原文](https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html)。模型：地缘政治、监管与制度变迁。
-- **圣诞前夜反弹**：Club 持仓走高，并解释为何不担心 Meta 眼镜受挫 [原文](https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html)。模型：护城河与单位经济模型。
+## P2｜美港 A 股市场 · 机构备忘录
+- **葡萄酒资产三年下跌后回暖**：FT 称 Michael Burry 的背书帮助恢复对年份香槟与勃艮第市场的信心——典型「名人信号改变群体预期」的二阶思维案例，注意其可持续性存疑。模型：二阶思维与预期差。[原文](https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1)
+- **Danny Meyer 谈餐饮规模化**（Odd Lots 播客）：从 Union Square Cafe 到 Shake Shack 的成功与 Tabla 的失败，是单位经济与扩张节奏的一手复盘。模型：二阶思维与预期差。[原文](https://omny.fm/shows/odd-lots/danny-meyer-on-what-it-takes-to-scale-a-restaurant)
+- **地缘扰动**：基辅市长称圣诞停火后遭导弹袭击；伊朗支持的伊拉克民兵称袭击科威特美军基地。对能源与风险溢价构成边际扰动，需观察是否外溢至航运与保险成本。模型：DCF 折现率中的风险溢价。[原文](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5) ｜[原文](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5)
 
-## P2｜美港 A 股市场 · 顶级机构/投资人备忘录
+## P3｜宏观经济与全球央行
+- **日本央行 JGB 市场流动性指标（11 月）**：官方月度数据，是观察日债买卖价差与做市深度的高频窗口，对全球久期定价有传导。模型：信用与流动性周期。[原文](https://www.boj.or.jp/en/paym/bond/ryudo.pdf)
+- **中国财政：扩大支出下基建乘数低于补贴**：提示财政发力结构差异——补贴直达居民端乘数更高，基建链条传导偏慢，影响内需修复斜率判断。模型：信用与流动性周期 + 监管制度。[原文](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ha0dLck1GMDdiSEV2OXFTckZvZXN0clFUcFJzM0hUZkFzbkg4NDkzdDJlYXZEUmZpVkh3dVlEeW0xRVRmUVdIRU5JS0JLWmFFeThaLXBsZ3ZEQnh6Y3h0WA?oc=5)
 
-- **前 BP 掌门人拟任贸易商 Mercuria 董事长**：Murray Auchincloss 于 2025 年 12 月卸任石油巨头 CEO 后转任 [原文](https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1)。模型：激励机制与代理成本。
-- **资管并购创纪录**（见 Top 3）[原文](https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1)。
-- **Odd Lots：Pablo Torre 如何改造体育媒体**——以调查报道（含快船队财务不当行为系列）重塑体育新闻流程 [原文](https://omny.fm/shows/odd-lots/how-pablo-torre-transformed-sports-media)。模型：叙事谬误与事后诸葛亮。
-- **东京核心通胀 1.5 年新高**（见 Top 3）[原文](https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5)。
-- **AI 芯片限制法案**（见 Top 3）[原文](https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5)。
-- **Rick Heitzmann（FirstMark）**：武器化 AI 使网络安全成为其 2027 年头号配置方向 [原文](https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html)。模型：二阶思维与预期差。
-
-## P3｜宏观经济与全球央行政策
-
-- **ECB Schnabel 接受 FAZ 采访** [原文](https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html)。模型：信用与流动性周期。
-- **BOJ 行长植田在经团联恳谈会演讲（AI 与日本经济）** [原文](https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm)。模型：信用与流动性周期。
-- **中国央行 12/25 开展 180 亿元隔夜逆回购** [原文](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CVXdCQUlBUS1rLWpmbUxUTk56MlBwVF9DTjZucU1fZVozUWlzQnJKcFhvM1pJbnNXc2M1elJzbnUxSldydnVmMEs5YWMyLXN2MW1lbHlvTUVYRGY1QThlUTlqcVJyM2pK?oc=5)。
-- **央行中间价：1 美元对人民币 6.7004 元** [原文](https://news.google.com/rss/articles/CBMijAFBVV95cUxPQUl6V0hMZHpYNUZoTWlYVV9SVlJwUEZDdHB1dWxfaW4zZmczS0VWcE5GZGo2MVRndnh0Yk5lQV8tS3BTclZ4U2lwcnJHWW84M2pyd2wtYmlwMXVNemgyMkxZeU1ESk56T0pxN0lObDZKMGlZOE5ibU9BZWg2TjMzeTJkeFdJSkszeGpNdw?oc=5)。
+## P4｜金融科技 · 量化 · 加密
+- **Net Interest 2026 年度回顾**（Marc Rubinstein）：全年金融科技与银行体系关键事件的系统复盘，适合作为年度框架校准材料。模型：幂律分布与肥尾风险。[原文](https://www.netinterest.co/p/net-interest-2026-year-in-review)
 
 ## 🤖 AI Builders 前沿精选
+- Alex Albert（Anthropic）：给 Opus 5.6 生成讲解视频的提示词技巧——「假设观众无背景、只看一次，聚焦 2~3 个要点」。[原文](https://x.com/alexalbert__/status/2136114693060313461)
+- Aaron Levie（Box）：Agent 落地的前提是权限边界可信——只能访问正确数据、共享给正确的人、必要时升级到正确的人。模型：激励机制与代理成本。[原文](https://x.com/levie/status/2135987909261930531)
+- Garry Tan 与 Guillermo Rauch 分别表达对 agent 工具与 vGPU 的正面反馈，指向 agent 工作流与算力供给两条线。[原文](https://x.com/garrytan/status/2136217885584617934) ｜[原文](https://x.com/rauchg/status/2136168276157997320)
 
-- **Sahil Lavingia 用 Claude 做出 IRS 应用**：AI 交付速度与官僚流程时间尺度的反差 [原文](https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL)。
-- **Sam Altman**：称当前是 AI 的「紧急时刻」，模型在某些重要维度已超越人类，需联邦政府关注 [原文](https://x.com/sama/status/2135841878721589325)。
-- **OpenAI 产品动态**：Codex/ChatGPT 支持为动画、游戏、播客、视频生成音效 [原文](https://x.com/thsottiaux/status/2135894450614550969)；Claude 在 iPhone/Android 上线 widgets，可调用 Opus 5.6 生成样式 [原文](https://x.com/claudeai/status/2135828725987987575)。
+## 📚 与 book-coach 联动｜今日精读 1 篇
+- **推荐送入 book-coach**：FT《Gold to recover in 2027 after savage year-end sell-off》｜模型：信用与流动性周期 + 地缘政治/制度变迁｜门槛 **L2**｜建议模式 **① 原文直读（raw_immersion）**｜与在读《资产管理：因子投资的系统方法》在「信用与流动性周期」上直接重叠。[原文](https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1)
+- **分诊提示**：WIP 空位 2/3，可入队；建议回电脑发给 book-coach 分诊并按需归档。
+- **今日考评素材（Level 3 迁移）**：用「信用与流动性周期」模型，3~5 句推演 **日本央行 JGB 流动性指标（11 月）** 的真实定价与风控含义 [原文](https://www.boj.or.jp/en/paym/bond/ryudo.pdf)；或用 **中国 10 年期国债收益率创新低 + 央行关注非理性交易** 做同一模型的迁移检验 [原文](https://news.google.com/rss/articles/CBMia0FVX3lxTFB1RW9OVERZRXN6ZklUNmEwcmh6UHF5NTQ4YW1lZF8yVi1iWUZ6OE1GbjVhcnpoS0hVTDJBUlg2WjRyZDFmQTBfNFFTakYxNGM0VndmTmNUYWxqN0NVMmxZT1RjMnZYN041eWgw?oc=5)
 
-## 📚 与 book-coach 联动｜今日精读 1 篇 & Level 3 考评素材
-
-**今日送入 book-coach 的深度材料**：FT《Former BP boss lined up as chair of trading house Mercuria》[原文](https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1)
-- 对应模型：激励机制与代理成本（fe-incentives）
-- 估算门槛：**L2**｜建议模式：**① 原文直读（raw_immersion）**
-- 分诊提示：WIP 空位 2/3（可入队）｜建议回电脑发给 book-coach 分诊并按需归档
-
-**今日考评素材（检验在读《资产管理：因子投资的系统方法》）**：
-- 用「激励机制与代理成本」推演 Hugging Face CEO 访谈中的开源定价与英伟达交易含义 [原文](https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source)。
-- 用同一模型推演「招聘端要求识别 AI 错误」对人力资本定价与风控的含义 [原文](https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html)。
-
-## 🧭 与 reading-planner 联动｜1 行体系脉搏
-
-WIP 1/3（在读《资产管理：因子投资的系统方法》7 章核心主干切片）｜林迪配比：经典 100% / 前沿 0%｜今日到期 SM-2 复习卡：0 张｜当前缺口模型：护城河与单位经济、机会成本与资本配置、逆向思维。
+## 🧭 与 reading-planner 联动｜体系脉搏
+- 当前 WIP **1/3**，在读《资产管理：因子投资的系统方法》（7 章核心主干切片）；林迪配比 **经典 100% / 前沿 0%**；今日到期 SM-2 复习卡 **0 张**。缺口模型集中在护城河与单位经济、机会成本与资本配置、逆向思维——今日 P1 网络安全两条正好可补「护城河与单位经济」的实战案例。
